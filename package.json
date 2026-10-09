@@ -6,12 +6,15 @@
   "types": "lib/index.d.ts",
   "repository": {
     "type": "git",
-    "url": "https://github.com/FormicAcidGD/ptfst-db.git"
+    "url": "https://github.com/ptfstools/ptfst-db.git"
   },
   "type": "module",
   "author": "FormicAcid",
   "license": "ISC",
   "dependencies": {
     "typescript": "^5.3.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4"
   }
 }

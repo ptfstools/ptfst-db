@@ -1,9 +1,9 @@
 {
-    "compilerOptions": {
-      "target": "ES2020",
-      "module": "ES2020",
-      "declaration": true,
-      "outDir": "./lib"
-    },
-    "include": ["src"]
-  }
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ES2020",
+    "declaration": true,
+    "outDir": "./lib"
+  },
+  "include": ["src"],
+}
