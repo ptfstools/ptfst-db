@@ -55,7 +55,7 @@ function generateAirports(): Airport[] {
                     author: "Official",
                     link: "https://github.com/Treelon/ptfs-charts/tree/main/Rockford/Air%20Base%20Garry",
                     sids: []
-                 },,
+                 },
                 {
                     author: "24scope",
                     link: "https://24scope.zedruc.net",
@@ -2236,7 +2236,7 @@ function generateAirports(): Airport[] {
                             runways: ["07", "16", "25", "34"]
                         }
                     ]
-                },,
+                },
                 {
                     author: "24scope",
                     link: "https://24scope.zedruc.net",
@@ -2369,7 +2369,7 @@ function generateAirports(): Airport[] {
                 {
                     author: "Official",
                     link: "https://github.com/Treelon/ptfs-charts/tree/main/Grindavik/Pingeyri"
-                },,
+                },
                 {
                     author: "24scope",
                     link: "https://24scope.zedruc.net",
