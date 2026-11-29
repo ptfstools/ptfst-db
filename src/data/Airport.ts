@@ -152,7 +152,7 @@ function generateAirports(): Airport[] {
             runwayInfo: [
                 {
                     name1: "19",
-                    name2: "1",
+                    name2: "01",
                     length: 1378,
                     type:"concrete"
                 }
@@ -271,19 +271,19 @@ function generateAirports(): Airport[] {
                 {
                     name1: "25R",
                     name2: "07L",
-                    length: 3048,
+                    length: 3408,
                     type: "concrete"
                 },
                 {
                     name1: "25C",
-                    name2: "06C",
+                    name2: "07C",
                     length: 3680,
                     type: "concrete"
                 },            
                 {
                     name1: "25L",
                     name2: "07R",
-                    length: 3197,
+                    length: 3917,
                     type: "concrete"
                 }
 			],
@@ -600,7 +600,7 @@ function generateAirports(): Airport[] {
             generalInfo: "Location: Rockford PTFS\nICAO/IATA: IMLR / MEL\nLat/Long: N41° 43.3', W000° 00.1'\nElevation: 0 ft\n\nAirport Use: Public",
             runwayInfo: [
                 {
-                    name1: "7",
+                    name1: "07",
                     name2: "25",
                     length: 2997,
                     type: "concrete"
@@ -713,7 +713,7 @@ function generateAirports(): Airport[] {
                 {
                     name1: "15",
                     name2: "33",
-                    length: 3355,
+                    length: 3660,
                     type: "concrete"
                 }
 			],
@@ -1276,7 +1276,7 @@ function generateAirports(): Airport[] {
                 {
                     name1: "08",
                     name2: "26",
-                    length: 1130,
+                    length: 1137,
                     type: "concrete"
                 }
             ],
@@ -1328,13 +1328,13 @@ function generateAirports(): Airport[] {
                 {
                     name1: "07",
                     name2: "25",
-                    length: 3430,
+                    length: 3471,
                     type: "concrete"
                 },
                 {
                     name1: "16",
                     name2: "34",
-                    length: 3430,
+                    length: 3471,
                     type: "concrete"
                 }
             ],
@@ -1365,7 +1365,7 @@ function generateAirports(): Airport[] {
                 {
                     name1: "13",
                     name2: "31",
-                    length: 1000,
+                    length: 1387,
                     type: "concrete"
                 }
             ],
