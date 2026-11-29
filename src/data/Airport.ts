@@ -415,22 +415,26 @@ function generateAirports(): Airport[] {
                         {
                             name: "DARRK3",
                             runways: ["07L", "07C", "07R", "25L", "25C", "25R"],
-                            transitions: ["SPACE", "SEEKS"]
+                            transitions: ["SPACE", "SEEKS"],
+                            route: "DARRK"
                         },
                         {
                             name: "KENED2",
                             runways: ["07L", "07C", "07R", "25L", "25C", "25R"],
-                            transitions: ["RENDR", "JOOPY", "DINER"]
+                            transitions: ["RENDR", "JOOPY", "DINER"],
+                            route: "KENED"
                         },
                         {
                             name: "LOGAN4",
                             runways: ["25L", "25C", "25R"],
-                            transitions: ["RENDR", "DINER"]
+                            transitions: ["RENDR", "DINER"],
+                            route: "LOGAN"
                         },
                         {
                             name: "OSHNN1",
                             runways: ["25L", "25C", "25R"],
-                            transitions: ["SILVA", "CYRIL", "GRASS"]
+                            transitions: ["SILVA", "CYRIL", "GRASS"],
+                            route: "OSHNN"
                         },
                         {
                             name: "RFD6",
@@ -444,7 +448,8 @@ function generateAirports(): Airport[] {
                         {
                             name: "WNNDY3",
                             runways: ["07L", "07C", "07R"],
-                            transitions: ["NARXX", "SILVA"]
+                            transitions: ["OCEEN", "SILVA"],
+                            route: "WNNDY"
                         }
                     ]
                 },
@@ -740,7 +745,8 @@ function generateAirports(): Airport[] {
                         {
                             name: "GRASS1",
                             runways: ["24"],
-                            transitions: ["ANYMS", "RENTS"]
+                            transitions: ["ANYMS", "RENTS"],
+                            route: "GRASS"
                         },
                         {
                             name: "LCK1",
@@ -748,12 +754,15 @@ function generateAirports(): Airport[] {
                         },
                         {
                             name: "ODOKU1",
-                            runways: ["06", "24"]
+                            runways: ["06", "24"],
+                            route: "ODOKU",
+                            transitions: ["LAZER"]
                         },
                         {
                             name: "RENTS1",
                             runways: ["06"],
-                            transitions: ["CAWZE", "ANYMS", "JUSTY"]
+                            transitions: ["CAWZE", "ANYMS", "JUSTY"],
+                            route: "RENTS"
                         }
                     ]
                 },
@@ -772,49 +781,57 @@ function generateAirports(): Airport[] {
                         name: "ANYMS1J",
                         runways: [
                             "06"
-                        ]
+                        ],
+                        route: "ANYMS"
                     },
                     {
                         name: "JAMSI1J",
                         runways: [
                             "06"
-                        ]
+                        ],
+                        route: "JAMSI"
                     },
                     {
                         name: "JUSTY1J",
                         runways: [
                             "06"
-                        ]
+                        ],
+                        route: "JUSTY"
                     },
                     {
                         name: "REAPR1J",
                         runways: [
                             "06"
-                        ]
+                        ],
+                        route: "REAPR"
                     },
                     {
                         name: "ANYMS1L",
                         runways: [
                             "24"
-                        ]
+                        ],
+                        route: "ANYMS"
                     },
                     {
                         name: "JAMSI1L",
                         runways: [
                             "24"
-                        ]
+                        ],
+                        route: "JAMSI"
                     },
                     {
                         name: "JUSTY1L",
                         runways: [
                             "24"
-                        ]
+                        ],
+                        route: "JUSTY"
                     },
                     {
                         name: "REAPR1L",
                         runways: [
                             "24"
-                        ]
+                        ],
+                        route: "REAPR"
                     },     
                 ]
                 },
@@ -964,7 +981,8 @@ function generateAirports(): Airport[] {
                     sids: [
                         {
                             name: "IAB1",
-                            runways: ["09L", "09R", "27L", "27R"]
+                            runways: ["09L", "09R", "27L", "27R"],
+                            transitions: ["ANYMS", "RENTS", "JAMSI", "GRASS", "JACKI"]
                         }
                     ]
                 },
@@ -1035,17 +1053,20 @@ function generateAirports(): Airport[] {
                         {
                             name: "BEANS3",
                             runways: ["25"],
-                            transitions: ["SPACE", "SEEKS"]
+                            transitions: ["SPACE", "SEEKS"],
+                            route: "BEANS"
                         },
                         {
                             name: "HAWFA1",
                             runways: ["07", "25"],
-                            transitions: ["OCEEN", "ANYMS"]
+                            transitions: ["OCEEN", "ANYMS"],
+                            route: "HAWFA"
                         },
                         {
                             name: "KENED2",
                             runways: ["07", "25"],
-                            transitions: ["RENDR", "DINER"]
+                            transitions: ["RENDR", "DINER"],
+                            route: "KENED"
                         },
                         {
                             name: "MLR1",
@@ -1054,7 +1075,8 @@ function generateAirports(): Airport[] {
                         {
                             name: "SAWPE1",
                             runways: ["07"],
-                            transitions: ["SPACE", "BEANS"]
+                            transitions: ["SPACE", "BEANS"],
+                            route: "SAWPE"
                         }
                     ]
                 },
@@ -1255,19 +1277,25 @@ function generateAirports(): Airport[] {
                     sids: [
                         {
                             name: "CAMEL2",
-                            runways: ["11", "29", "33"]
+                            runways: ["11", "29", "33"],
+                            route: "CAMEL",
+                            transitions: ["TINDR", "NOONU", "STRAX", "TALIS"]
                         },
                         {
                             name: "DINER2",
-                            runways: ["11", "29", "33"]
+                            runways: ["11", "29", "33"],
+                            route: "DINER",
+                            transitions: ["TINDR", "NOONU", "STRAX", "TALIS"]
                         },
                         {
                             name: "NARXX1",
-                            runways: ["11", "29", "33"]
+                            runways: ["11", "29", "33"],
+                            transitions: ["TINDR", "NOONU", "STRAX", "TALIS"]
                         },
                         {
                             name: "PER2",
-                            runways: ["11", "15", "29", "33"]
+                            runways: ["11", "15", "29", "33"],
+                            transitions: ["ROSMO", "CAMEL", "CYRIL"]
                         }
                     ]
                 },
@@ -1569,12 +1597,12 @@ function generateAirports(): Airport[] {
                         {
                             name: "MONTN1",
                             runways: ["09"],
-                            transitions: ["DINER", "ROM", "OCEAN", "PYN"]
+                            transitions: ["DINER", "ROM", "OCEEN", "PYN"]
                         },
                         {
                             name: "OCEAN1",
                             runways: ["27"],
-                            transitions: ["ROM", "DINER", "PYN", "OCEAN"]
+                            transitions: ["ROM", "DINER", "PYN", "OCEEN"]
                         },
                         {
                             name: "RES1",
@@ -1706,7 +1734,8 @@ function generateAirports(): Airport[] {
                         {
                             name: "ECHHO1",
                             runways: ["08", "26"],
-                            transitions: ["THACC", "SPACE"]
+                            transitions: ["THACC", "SPACE"],
+                            route: "ECHHO"
                         },
                         {
                             name: "SAU1",
@@ -1716,12 +1745,14 @@ function generateAirports(): Airport[] {
                         {
                             name: "SAYOW1",
                             runways: ["08"],
-                            transitions: ["GODLU", "ODOKU"]
+                            transitions: ["GODLU", "ODOKU"],
+                            route: "SAYOW"
                         },
                         {
                             name: "ZZOOO1",
                             runways: ["26"],
-                            transitions: ["GODLU", "ODOKU"]
+                            transitions: ["GODLU", "ODOKU"],
+                            route: "ZZOOO"
                         }
                     ]
                 },
@@ -1894,25 +1925,31 @@ function generateAirports(): Airport[] {
                         {
                             name: "ASTRO1",
                             runways: ["02", "31"],
-                            transitions: ["BLANK", "ONDER", "PROBE", "DINER"]
+                            transitions: ["BLANK", "ONDER", "PROBE", "DINER"],
+                            route: "ASTRO"
                         },
                         {
                             name: "HONDA1",
-                            runways: ["02", "20"]
+                            runways: ["02", "20"],
+                            route: "HONDA",
+                            transitions: ["LETSE"]
                         },
                         {
                             name: "LETSE1",
                             runways: ["02"],
-                            transitions: ["RENDR", "PROBE", "DINER"]
+                            transitions: ["RENDR", "PROBE", "DINER"],
+                            route: "LETSE"
                         },
                         {
                             name: "ONDER1",
                             runways: ["13", "20"],
-                            transitions: ["PROBE", "DINER"]
+                            transitions: ["PROBE", "DINER"],
+                            route: "ONDER"
                         },
                         {
                             name: "TOKYO1",
-                            runways: ["02", "13", "20", "31"]
+                            runways: ["02", "13", "20", "31"],
+                            transitions: ["ASTRO", "ONDER", "PIPER"]
                         }
                     ]
                 },
@@ -1924,241 +1961,281 @@ function generateAirports(): Airport[] {
                             name: "BLANK1W",
                             runways: [
                                 "02"
-                            ]
+                            ],
+                            route: "BLANK"
                         },
                         {
                             name: "EURAD1W",
                             runways: [
                                 "02"
-                            ]
+                            ],
+                            route: "EURAD"
                         },
                         {
                             name: "HONDA1W",
                             runways: [
                                 "02"
-                            ]
+                            ],
+                            route: "HONDA"
                         },
                         {
                             name: "RENDR1W",
                             runways: [
                                 "02"
-                            ]
+                            ],
+                            route: "RENDR"
                         },
                         {
                             name: "ONDER1W",
                             runways: [
                                 "02"
-                            ]
+                            ],
+                            route: "ONDER"
                         },
                         {
                             name: "BLANK1X",
                             runways: [
                                 "13"
-                            ]
+                            ],
+                            route: "BLANK"
                         },
                         {
                             name: "EURAD1X",
                             runways: [
                                 "13"
-                            ]
+                            ],
+                            route: "EURAD"
                         },
                         {
                             name: "HONDA1X",
                             runways: [
                                 "13"
-                            ]
+                            ],
+                            route: "HONDA"
                         },
                         {
                             name: "RENDR1X",
                             runways: [
                                 "13"
-                            ]
+                            ],
+                            route: "RENDR"
                         },
                         {
                             name: "ONDER1X",
                             runways: [
                                 "13"
-                            ]
+                            ],
+                            route: "ONDER"
                         },
                         {
                             name: "BLANK1Y",
                             runways: [
                                 "20"
-                            ]
+                            ],
+                            route: "BLANK"
                         },
                         {
                             name: "EURAD1Y",
                             runways: [
                                 "20"
-                            ]
+                            ],
+                            route: "EURAD"
                         },
                         {
                             name: "HONDA1Y",
                             runways: [
                                 "20"
-                            ]
+                            ],
+                            route: "HONDA"
                         },
                         {
                             name: "RENDR1Y",
                             runways: [
                                 "20"
-                            ]
+                            ],
+                            route: "RENDR"
                         },
                         {
                             name: "ONDER1Y",
                             runways: [
                                 "20"
-                            ]
+                            ],
+                            route: "ONDER"
                         },
                         {
                             name: "BLANK1Z",
                             runways: [
                                 "31"
-                            ]
+                            ],
+                            route: "BLANK"
                         },
                         {
                             name: "EURAD1Z",
                             runways: [
                                 "31"
-                            ]
+                            ],
+                            route: "EURAD"
                         },
                         {
                             name: "HONDA1Z",
                             runways: [
                                 "31"
-                            ]
+                            ],
+                            route: "HONDA"
                         },
                         {
                             name: "RENDR1Z",
                             runways: [
                                 "31"
-                            ]
+                            ],
+                            route: "RENDR"
                         },
                         {
                             name: "ONDER1Z",
                             runways: [
                                 "31"
-                            ]
+                            ],
+                            route: "ONDER"
                         },
                         {
                             name: "BLANK2A",
                             runways: [
                                 "02"
-                            ]
+                            ],
+                            route: "BLANK"
                         },
                         {
                             name: "EURAD2A",
                             runways: [
                                 "02"
-                            ]
+                            ],
+                            route: "EURAD"
                         },
                         {
                             name: "HONDA2A",
                             runways: [
                                 "02"
-                            ]
+                            ],
+                            route: "HONDA"
                         },
                         {
                             name: "RENDR2A",
                             runways: [
                                 "02"
-                            ]
+                            ],
+                            route: "RENDR"
                         },
                         {
                             name: "ONDER2A",
                             runways: [
                                 "02"
-                            ]
+                            ],
+                            route: "ONDER"
                         },
                         {
                             name: "BLANK2B",
                             runways: [
                                 "13"
-                            ]
+                            ],
+                            route: "BLANK"
                         },
                         {
                             name: "EURAD2B",
                             runways: [
                                 "13"
-                            ]
+                            ],
+                            route: "EURAD"
                         },
                         {
                             name: "HONDA2B",
                             runways: [
                                 "13"
-                            ]
+                            ],
+                            route: "HONDA"
                         },
                         {
                             name: "RENDR2B",
                             runways: [
                                 "13"
-                            ]
+                            ],
+                            route: "RENDR"
                         },
                         {
                             name: "ONDER2B",
                             runways: [
                                 "13"
-                            ]
+                            ],
+                            route: "ONDER"
                         },
                         {
                             name: "BLANK2C",
                             runways: [
                                 "20"
-                            ]
+                            ],
+                            route: "BLANK"
                         },
                         {
                             name: "EURAD2C",
                             runways: [
                                 "20"
-                            ]
+                            ],
+                            route: "EURAD"
                         },
                         {
                             name: "HONDA2C",
                             runways: [
                                 "20"
-                            ]
+                            ],
+                            route: "HONDA"
                         },
                         {
                             name: "RENDR2C",
                             runways: [
                                 "20"
-                            ]
+                            ],
+                            route: "RENDR"
                         },
                         {
                             name: "ONDER2C",
                             runways: [
                                 "20"
-                            ]
+                            ],
+                            route: "ONDER"
                         },
                         {
                             name: "BLANK2D",
                             runways: [
                                 "31"
-                            ]
+                            ],
+                            route: "BLANK"
                         },
                         {
                             name: "EURAD2D",
                             runways: [
                                 "31"
-                            ]
+                            ],
+                            route: "EURAD"
                         },
                         {
                             name: "HONDA2D",
                             runways: [
                                 "31"
-                            ]
+                            ],
+                            route: "HONDA"
                         },
                         {
                             name: "RENDR2D",
                             runways: [
                                 "31"
-                            ]
+                            ],
+                            route: "RENDR"
                         },
                         {
                             name: "ONDER2D",
                             runways: [
                                 "31"
-                            ]
+                            ],
+                            route: "ONDER"
                         },
                     ]
                 },
@@ -2327,12 +2404,14 @@ function generateAirports(): Airport[] {
                     sids: [
                         {
                             name: "BLANK1",
-                            runways: ["07", "16", "25", "34"]
+                            runways: ["07", "16", "25", "34"],
+                            route: "BLANK"
                         },
                         {
                             name: "CELAR5",
                             runways: ["07", "16", "25", "34"],
-                            transitions: ["SUNST", "SAWPE", "SPACE"]
+                            transitions: ["SUNST", "SAWPE", "SPACE"],
+                            route: "CELAR"
                         },
                         {
                             name: "GVK2",
@@ -2340,7 +2419,8 @@ function generateAirports(): Airport[] {
                         },
                         {
                             name: "WILLG1",
-                            runways: ["07", "16", "25", "34"]
+                            runways: ["07", "16", "25", "34"],
+                            route: "WILLG"
                         }
                     ]
                 },
