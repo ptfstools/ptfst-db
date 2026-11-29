@@ -1,51 +1,47 @@
 import { generateAircraft, type Aircraft } from "./data/Aircraft";
-import {
-	generateAirports,
-	type Airport,
-	type ChartPack,
-} from "./data/Airport";
+import { generateAirports, type Airport, type ChartPack } from "./data/Airport";
 import { generateFixes, type Fix } from "./data/Enroute";
 
+const normalize = (value: string): string => value.trim().toUpperCase();
+
+function requireAirport(code: string): Airport {
+    const wanted = normalize(code);
+    for (const airport of generateAirports()) {
+        if (normalize(airport.code) === wanted) return airport;
+    }
+    throw new Error(`No airport found for code: ${code}`);
+}
+
+function hasCode(aircraft: Aircraft, wanted: string): boolean {
+    return [aircraft.icao, ...(aircraft.aliases ?? [])].some((code) => normalize(code) === wanted);
+}
+
 class PTFSTDB {
-	getCharts(code: string): ChartPack[] {
-		const airport: Airport = this.findAirport(code);
-		return airport.chartPacks;
-	}
+    getAirport(code: string): Airport {
+        return requireAirport(code);
+    }
 
-	getAirport(code: string): Airport {
-		return this.findAirport(code);
-	}
+    getCharts(code: string): ChartPack[] {
+        return requireAirport(code).chartPacks;
+    }
 
-	getAircraft(icao: string): Aircraft[] {
-		const normalizedIcao: string = icao.trim().toUpperCase();
-		return generateAircraft().filter(
-			(aircraft) => aircraft.icao.toUpperCase() === normalizedIcao,
-		);
-	}
+    getAircraft(icao: string): Aircraft[] {
+        const wanted = normalize(icao);
+        return generateAircraft().filter((aircraft) => hasCode(aircraft, wanted));
+    }
 
-	getEnroute(name: string): Fix[] {
-		const normalizedName: string = name.trim().toUpperCase();
-		return generateFixes().filter(
-			(fix) => fix.name.toUpperCase() === normalizedName,
-		);
-	}
+    getAircraftByType(aircraftType: string): Aircraft | undefined {
+        const wanted = normalize(aircraftType);
+        return generateAircraft().find((aircraft) => aircraft.aircraftType !== undefined && normalize(aircraft.aircraftType) === wanted);
+    }
 
-	private findAirport(code: string): Airport {
-		const normalizedCode: string = code.trim().toUpperCase();
-		const airport = generateAirports().find(
-			(candidate) => candidate.code.toUpperCase() === normalizedCode,
-		);
-
-		if (!airport) {
-			throw new Error(`No airport found for code: ${code}`);
-		}
-
-		return airport;
-	}
-
+    getEnroute(name: string): Fix[] {
+        const wanted = normalize(name);
+        return generateFixes().filter((fix) => normalize(fix.name) === wanted);
+    }
 }
 
 export { PTFSTDB };
 export * from "./data/Aircraft";
-export * from './data/Airport';
+export * from "./data/Airport";
 export * from "./data/Enroute";
