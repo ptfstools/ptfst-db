@@ -225,29 +225,69 @@ function generateAirports(): Airport[] {
                 },
                 {
                     author: "userwastaken, din0_nuggies21",
-                    link: "https://docs.google.com/document/d/1wazg7w22DMyvJdu869_BnNwvA0aR6naw9y0kKw3sNO4/edit"
+                    link: "https://docs.google.com/document/d/1wazg7w22DMyvJdu869_BnNwvA0aR6naw9y0kKw3sNO4/edit",
+                    runways: [
+                        {
+                            name1: "06R",
+                            name2: "24L",
+                            length: 1320,
+                            type: "sand"
+                        },
+                        {
+                            name1: "06C",
+                            name2: "24C",
+                            length: 1235,
+                            type: "sand"
+                        },
+                        {
+                            name1: "06L",
+                            name2: "24R",
+                            length: 1150,
+                            type: "sand"
+                        }
+                    ]
+                },
+                {
+                    author: "AeroSD",
+                    link: "https://docs.google.com/document/d/1la_9CRWX-WQD9sHPm_LbXmxsr25o2wc8HXtz_ltRLCE/edit",
+                    runways: [
+                        {
+                            name1: "18",
+                            name2: "36",
+                            type: "sand"
+                        },
+                        {
+                            name1: "09",
+                            name2: "27",
+                            type: "sand"
+                        },
+                        {
+                            name1: "14",
+                            name2: "32",
+                            type: "sand"
+                        }
+                    ]
+                },
+                {
+                    author: "develop331",
+                    link: "https://drive.google.com/file/d/1lNjFAo-60-MzkQKs8wVDhE-cymoPAEQe/view",
+                    runways: [
+                        {
+                            name1: "01",
+                            name2: "19",
+                            type: "sand"
+                        },
+                        {
+                            name1: "05",
+                            name2: "23",
+                            type: "sand"
+                        }
+                    ]
                 }
             ],
             generalInfo: "Location: Cyprus PTFS\nICAO/IATA: IBAR / BRR\nLat/Long: N41° 38.0', W000° 10.8'\nElevation: 0 ft\n\nAirport Use: Public",
             runwayInfo: [
-                {
-                    name1: "06R",
-                    name2: "24L",
-                    length: 1320,
-                    type: "sand"
-                },
-                {
-                    name1: "06C",
-                    name2: "24C",
-                    length: 1235,
-                    type: "sand"
-                },
-                {
-                    name1: "06L",
-                    name2: "24R",
-                    length: 1150,
-                    type: "sand"
-                }
+
 			],
             commsInfo: "Barra Tower: 118.750\nLazarus Centre: 126.300",
         },
