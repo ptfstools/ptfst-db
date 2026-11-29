@@ -1,5 +1,5 @@
 import { generateAircraft, type Aircraft } from "./data/Aircraft.js";
-import { generateAirports, type Airport, type ChartPack } from "./data/Airport.js";
+import { generateAirports, type Airport, type ChartPack, type Runway } from "./data/Airport.js";
 import { generateFixes, type Fix } from "./data/Enroute.js";
 
 const normalize = (value: string): string => value.trim().toUpperCase();
@@ -23,6 +23,14 @@ class PTFSTDB {
 
     getCharts(code: string): ChartPack[] {
         return requireAirport(code).chartPacks;
+    }
+
+    getRunways(code: string, author?: string): Runway[] {
+        const airport = requireAirport(code);
+        if (author === undefined) return airport.runwayInfo;
+        const wanted = normalize(author);
+        const pack = airport.chartPacks.find((chartPack) => normalize(chartPack.author) === wanted);
+        return pack?.runways ?? airport.runwayInfo;
     }
 
     getAircraft(icao: string): Aircraft[] {

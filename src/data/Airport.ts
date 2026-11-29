@@ -18,13 +18,14 @@ interface Runway {
     name1: string,
     name2: string,
     width?: number,
-    length: number,
+    length?: number,
     type: "concrete" | "sand" | "grass" | "water",
 }
 interface ChartPack {
     author: string,
     link: string,
-    sids?: SID[]
+    sids?: SID[],
+    runways?: Runway[]
 }
 interface SID {
     name: string,
@@ -2520,5 +2521,5 @@ function getAirportByName(name: string): Airport | undefined {
     })
     return a
 }
-export { getAirport as findAirport, generateAirports, getAirportByName, getDefaultAirport, type Airport, type ChartPack };
+export { getAirport as findAirport, generateAirports, getAirportByName, getDefaultAirport, type Airport, type ChartPack, type Runway, type SID };
 
