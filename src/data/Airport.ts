@@ -346,31 +346,37 @@ function generateAirports(): Airport[] {
                     sids: [
                         {
                             name: "DARRK3",
-                            runways: []
+                            runways: ["07L", "07C", "07R", "25L", "25C", "25R"],
+                            transitions: ["SPACE", "SEEKS"]
                         },
                         {
                             name: "KENED2",
-                            runways: []
+                            runways: ["07L", "07C", "07R", "25L", "25C", "25R"],
+                            transitions: ["RENDR", "JOOPY", "DINER"]
                         },
                         {
                             name: "LOGAN4",
-                            runways: []
+                            runways: ["25L", "25C", "25R"],
+                            transitions: ["RENDR", "DINER"]
                         },
                         {
                             name: "OSHNN1",
-                            runways: []
+                            runways: ["25L", "25C", "25R"],
+                            transitions: ["SILVA", "CYRIL", "GRASS"]
                         },
                         {
-                            name: "ROCKFORD6",
-                            runways: []
+                            name: "RFD6",
+                            runways: ["07L", "07C", "07R", "25L", "25C", "25R"]
                         },
                         {
-                            name: "TRAINING1",
-                            runways: []
+                            name: "TRN1",
+                            runways: ["25L", "25C", "25R"],
+                            transitions: ["SILVA", "CYRIL", "GRASS"]
                         },
                         {
                             name: "WNNDY3",
-                            runways: []
+                            runways: ["07L", "07C", "07R"],
+                            transitions: ["NARXX", "SILVA"]
                         }
                     ]
                 },
@@ -655,19 +661,21 @@ function generateAirports(): Airport[] {
                     sids: [
                         {
                             name: "GRASS1",
-                            runways: []
+                            runways: ["24"],
+                            transitions: ["ANYMS", "RENTS"]
                         },
                         {
-                            name: "LARNACA1",
-                            runways: []
+                            name: "LCK1",
+                            runways: ["06", "24"]
                         },
                         {
                             name: "ODOKU1",
-                            runways: []
+                            runways: ["06", "24"]
                         },
                         {
                             name: "RENTS1",
-                            runways: []
+                            runways: ["06"],
+                            transitions: ["CAWZE", "ANYMS", "JUSTY"]
                         }
                     ]
                 },
@@ -864,8 +872,8 @@ function generateAirports(): Airport[] {
                     link: "https://aeronav.space/app#IIAB/39-01",
                     sids: [
                         {
-                            name: "MCCONNELL1",
-                            runways: []
+                            name: "IAB1",
+                            runways: ["09L", "09R", "27L", "27R"]
                         }
                     ]
                 },
@@ -935,23 +943,27 @@ function generateAirports(): Airport[] {
                     sids: [
                         {
                             name: "BEANS3",
-                            runways: []
+                            runways: ["25"],
+                            transitions: ["SPACE", "SEEKS"]
                         },
                         {
                             name: "HAWFA1",
-                            runways: []
+                            runways: ["07", "25"],
+                            transitions: ["OCEEN", "ANYMS"]
                         },
                         {
                             name: "KENED2",
-                            runways: []
+                            runways: ["07", "25"],
+                            transitions: ["RENDR", "DINER"]
                         },
                         {
-                            name: "MELLOR1",
-                            runways: []
+                            name: "MLR1",
+                            runways: ["07", "25"]
                         },
                         {
                             name: "SAWPE1",
-                            runways: []
+                            runways: ["07"],
+                            transitions: ["SPACE", "BEANS"]
                         }
                     ]
                 },
@@ -1039,12 +1051,13 @@ function generateAirports(): Airport[] {
                     link: "https://aeronav.space/app#IPAP/29-01",
                     sids: [
                         {
-                            name: "KINDLE1",
-                            runways: []
+                            name: "KIN1",
+                            runways: ["17", "35"],
+                            transitions: ["ANYMS", "RENTS", "GRASS", "DEL", "JUSTY"]
                         },
                         {
-                            name: "PAPHOS1",
-                            runways: []
+                            name: "PFO1",
+                            runways: ["17", "35"]
                         }
                     ]
                 },
@@ -1151,19 +1164,19 @@ function generateAirports(): Airport[] {
                     sids: [
                         {
                             name: "CAMEL2",
-                            runways: []
+                            runways: ["11", "29", "33"]
                         },
                         {
                             name: "DINER2",
-                            runways: []
+                            runways: ["11", "29", "33"]
                         },
                         {
-                            name: "NARRX1",
-                            runways: []
+                            name: "NARXX1",
+                            runways: ["11", "29", "33"]
                         },
                         {
-                            name: "PERTH2",
-                            runways: []
+                            name: "PER2",
+                            runways: ["11", "15", "29", "33"]
                         }
                     ]
                 },
@@ -1459,24 +1472,28 @@ function generateAirports(): Airport[] {
                     link: "https://aeronav.space/app#IBTH/19-01",
                     sids: [
                         {
-                            name: "BARTHELEMY1",
-                            runways: []
+                            name: "SBH1",
+                            runways: ["09", "27"]
                         },
                         {
-                            name: "MOUNTAIN1",
-                            runways: []
+                            name: "MONTN1",
+                            runways: ["09"],
+                            transitions: ["DINER", "ROM", "OCEAN", "PYN"]
                         },
                         {
                             name: "OCEAN1",
-                            runways: []
+                            runways: ["27"],
+                            transitions: ["ROM", "DINER", "PYN", "OCEAN"]
                         },
                         {
-                            name: "RESURGE1",
-                            runways: []
+                            name: "RES1",
+                            runways: ["27"],
+                            transitions: ["PIPER", "PROBE", "WELSH", "INDEX", "EASTN"]
                         },
                         {
-                            name: "VONARX1",
-                            runways: []
+                            name: "VOX1",
+                            runways: ["09"],
+                            transitions: ["TALIS", "CAMEL", "DUNKS", "CYRIL"]
                         }
                     ]
                 },
@@ -1591,24 +1608,29 @@ function generateAirports(): Airport[] {
                     link: "https://aeronav.space/app#ISAU/19-01",
                     sids: [
                         {
-                            name: "BORDER1",
-                            runways: []
+                            name: "BRDR1",
+                            runways: ["08", "26"],
+                            transitions: ["SAWPE", "BEANS"]
                         },
                         {
                             name: "ECHHO1",
-                            runways: []
+                            runways: ["08", "26"],
+                            transitions: ["THACC", "SPACE"]
                         },
                         {
-                            name: "SAUTHEMPTONA1",
-                            runways: []
+                            name: "SAU1",
+                            runways: ["08", "26"],
+                            transitions: ["THACC", "SHREK", "SPACE", "BEANS", "ALDER"]
                         },
                         {
                             name: "SAYOW1",
-                            runways: []
+                            runways: ["08"],
+                            transitions: ["GODLU", "ODOKU"]
                         },
                         {
                             name: "ZZOOO1",
-                            runways: []
+                            runways: ["26"],
+                            transitions: ["GODLU", "ODOKU"]
                         }
                     ]
                 },
@@ -1747,23 +1769,26 @@ function generateAirports(): Airport[] {
                     sids: [
                         {
                             name: "ASTRO1",
-                            runways: []
+                            runways: ["02", "31"],
+                            transitions: ["BLANK", "ONDER", "PROBE", "DINER"]
                         },
                         {
                             name: "HONDA1",
-                            runways: []
+                            runways: ["02", "20"]
                         },
                         {
                             name: "LETSE1",
-                            runways: []
+                            runways: ["02"],
+                            transitions: ["RENDR", "PROBE", "DINER"]
                         },
                         {
                             name: "ONDER1",
-                            runways: []
+                            runways: ["13", "20"],
+                            transitions: ["PROBE", "DINER"]
                         },
                         {
                             name: "TOKYO1",
-                            runways: []
+                            runways: ["02", "13", "20", "31"]
                         }
                     ]
                 },
@@ -2178,19 +2203,20 @@ function generateAirports(): Airport[] {
                     sids: [
                         {
                             name: "BLANK1",
-                            runways: []
+                            runways: ["07", "16", "25", "34"]
                         },
                         {
                             name: "CELAR5",
-                            runways: []
+                            runways: ["07", "16", "25", "34"],
+                            transitions: ["SUNST", "SAWPE", "SPACE"]
                         },
                         {
-                            name: "GRINDAVIK2",
-                            runways: []
+                            name: "GVK2",
+                            runways: ["07", "16", "25", "34"]
                         },
                         {
                             name: "WILLG1",
-                            runways: []
+                            runways: ["07", "16", "25", "34"]
                         }
                     ]
                 },,
