@@ -1597,12 +1597,12 @@ function generateAirports(): Airport[] {
                         {
                             name: "MONTN1",
                             runways: ["09"],
-                            transitions: ["DINER", "ROM", "OCEEN", "PYN"]
+                            transitions: ["DINER", "ROM", "OCEEN"]
                         },
                         {
                             name: "OCEAN1",
                             runways: ["27"],
-                            transitions: ["ROM", "DINER", "PYN", "OCEEN"]
+                            transitions: ["ROM", "DINER", "OCEEN"]
                         },
                         {
                             name: "RES1",
