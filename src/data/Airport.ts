@@ -793,25 +793,25 @@ function generateAirports(): Airport[] {
                         ]
                     },
                     {
-                        name: "ANYMS1K",
+                        name: "ANYMS1L",
                         runways: [
                             "24"
                         ]
                     },
                     {
-                        name: "JAMSI1K",
+                        name: "JAMSI1L",
                         runways: [
                             "24"
                         ]
                     },
                     {
-                        name: "JUSTY1K",
+                        name: "JUSTY1L",
                         runways: [
                             "24"
                         ]
                     },
                     {
-                        name: "REAPR1K",
+                        name: "REAPR1L",
                         runways: [
                             "24"
                         ]
