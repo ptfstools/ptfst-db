@@ -786,8 +786,8 @@ function generateWaypoints(): Waypoint[] {
             name: "FLOAT",
         },
         {
-            x: 2490,
-            y: 2682,
+            x: 2463,
+            y: 2683,
             name: "FORCE",
         },
         {
@@ -991,8 +991,8 @@ function generateWaypoints(): Waypoint[] {
             name: "LYCOS",
         },
         {
-            x: 2735,
-            y: 2682,
+            x: 2673,
+            y: 2691,
             name: "MASEV",
         },
         {
@@ -1450,8 +1450,8 @@ function generateVORDMEs(): VORDME[] {
             name: "SAU",
         },
         {
-            x: 684,
-            y: 1229,
+            x: 724,
+            y: 1283,
             name: "GVK",
         },
     ]
