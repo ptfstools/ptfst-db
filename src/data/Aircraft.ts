@@ -114,6 +114,15 @@ function generateAircraft(): Aircraft[] {
         ["L101", "Lockheed Tristar", "Lockheed Tristar"],
         ["L101-KC-1", "KC-1", "KC-1"],
         ["B1", "B1 Lancer", "B1 Lancer"],
+        ["A332", "Airbus A330F"],
+        ["DC10", "DC-10"],
+        ["DC10", "DC-10F"],
+        ["COMT", "de Havilland Comet"],
+        ["B737", "Boeing 737 (AF1)"],
+        ["B742", "Boeing 747 (AF1)"],
+        ["ST75", "Boeing Stearman 75"],
+        ["H64", "AH-64 Apache"],
+        ["TOR", "Panavia Tornado"],
     ];
     return rows.map(([icao, name, aircraftType, aliases]) => ({
         icao,
