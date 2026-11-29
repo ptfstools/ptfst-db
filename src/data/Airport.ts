@@ -44,9 +44,6 @@ function generateAirports(): Airport[] {
             friendlyName: "Airbase Garry",
             groundCallsign: "",
             towerCallsigns: [
-                "Garry Approach",
-                "Garry Director",
-                "Garry Radar",
                 "Garry Tower",
             ],
             hasGround: false,
@@ -58,7 +55,63 @@ function generateAirports(): Airport[] {
                     author: "Official",
                     link: "https://github.com/Treelon/ptfs-charts/tree/main/Rockford/Air%20Base%20Garry",
                     sids: []
-                 },
+                 },,
+                {
+                    author: "24scope",
+                    link: "https://24scope.zedruc.net",
+                    sids: [
+                        {
+                            name: "ICTAM1A",
+                            runways: ["04"],
+                            route: "ICTAM"
+                        },
+                        {
+                            name: "HAWFA1A",
+                            runways: ["04"],
+                            route: "HAWFA"
+                        },
+                        {
+                            name: "LAVNO1A",
+                            runways: ["04"],
+                            route: "MOGTA LAVNO"
+                        },
+                        {
+                            name: "ACIDS1B",
+                            runways: ["22"],
+                            route: "ACIDS"
+                        },
+                        {
+                            name: "TRELN1A",
+                            runways: ["04"],
+                            route: "PEPUL TRELN"
+                        },
+                        {
+                            name: "TRELN1B",
+                            runways: ["22"],
+                            route: "TRELN"
+                        },
+                        {
+                            name: "ALDER1B",
+                            runways: ["22"],
+                            route: "ALDER"
+                        },
+                        {
+                            name: "SEEKS1B",
+                            runways: ["22"],
+                            route: "SEEKS"
+                        },
+                        {
+                            name: "BEANS1A",
+                            runways: ["04"],
+                            route: "LOGAN BEANS"
+                        },
+                        {
+                            name: "BEANS1B",
+                            runways: ["22"],
+                            route: "LOGAN BEANS"
+                        }
+                    ]
+                }
             ],
             generalInfo: "Location: Rockford PTFS\nICAO/IATA: IGAR / ABG\nLat/Long: N41° 44.6', W000° 02.0'\nElevation: 0 ft\n\nAirport Use: Military",
             runwayInfo: [
@@ -74,16 +127,13 @@ function generateAirports(): Airport[] {
         {
             code: "IJAF",
             friendlyName: "Al Najaf",
-            groundCallsign: "Al Najaf Ground",
+            groundCallsign: "",
             towerCallsigns: [
-                "Al Najaf Approach",
-                "Al Najaf Director",
-                "Al Najaf Radar",
                 "Al Najaf Tower",
             ],
-            hasGround: true,
+            hasGround: false,
             defaultTowerFrequency: "119.100",
-            defaultGroundFrequency: "121.700",
+            defaultGroundFrequency: "",
             maxAcft: "CRJ7/Q400",
             chartPacks: [
                  {
@@ -97,7 +147,53 @@ function generateAirports(): Airport[] {
                  {
                     author: "Midwest Avgeek",
                     link: "https://docs.google.com/document/d/1AAVgOdVWRAq070j-ExKGqF0lbdd2R4lzb-O3G9ISoy4/edit"
-                 }
+                 },
+                {
+                    author: "24scope",
+                    link: "https://24scope.zedruc.net",
+                    sids: [
+                        {
+                            name: "UDMUG1A",
+                            runways: ["07"],
+                            route: "UDMUG"
+                        },
+                        {
+                            name: "LLIME1A",
+                            runways: ["07"],
+                            route: "MORRD LLIME"
+                        },
+                        {
+                            name: "ABSRS1A",
+                            runways: ["07"],
+                            route: "DIZZI ABSRS"
+                        },
+                        {
+                            name: "BILLO1B",
+                            runways: ["25"],
+                            route: "IZO BILLO"
+                        },
+                        {
+                            name: "DOGGO1B",
+                            runways: ["25"],
+                            route: "DOGGO"
+                        },
+                        {
+                            name: "TRESN1B",
+                            runways: ["25"],
+                            route: "TRESN"
+                        },
+                        {
+                            name: "ROSMO1A",
+                            runways: ["07"],
+                            route: "ROSMO"
+                        },
+                        {
+                            name: "ROSMO1B",
+                            runways: ["25"],
+                            route: "ROSMO"
+                        }
+                    ]
+                }
             ],
             generalInfo: "Location: Izolirani PTFS\nICAO/IATA: IJAR / NJF\nLat/Long: N41° 49.4', W000° 16.4'\nElevation: 0 ft\n\nAirport Use: Public",
             runwayInfo: [
@@ -108,16 +204,13 @@ function generateAirports(): Airport[] {
                     type: "concrete"
                 }
 			],
-            commsInfo: "ATIS: 123.900\nAl Najaf Ground: 121.700\nAl Najaf Tower: 119.100\nAl Najaf Approach: 120.200\nNorsom Centre: 125.650",
+            commsInfo: "Al Najaf Tower: 119.100\nNorsom Centre: 125.650",
         },
         {
             code: "IBAR",
             friendlyName: "Barra Airport",
             groundCallsign: "",
             towerCallsigns: [
-                "Barra Approach",
-                "Barra Director",
-                "Barra Radar",
                 "Barra Tower",
             ],
             hasGround: false,
@@ -132,10 +225,6 @@ function generateAirports(): Airport[] {
                 {
                     author: "userwastaken, din0_nuggies21",
                     link: "https://docs.google.com/document/d/1wazg7w22DMyvJdu869_BnNwvA0aR6naw9y0kKw3sNO4/edit"
-                },
-                {
-                    author: "Sander",
-                    link: "https://cdn.discordapp.com/attachments/876914987715686440/888806599844593745/EGPR_CHARTS.pdf"
                 }
             ],
             generalInfo: "Location: Cyprus PTFS\nICAO/IATA: IBAR / BRR\nLat/Long: N41° 38.0', W000° 10.8'\nElevation: 0 ft\n\nAirport Use: Public",
@@ -149,9 +238,6 @@ function generateAirports(): Airport[] {
             friendlyName: "Boltic Airfield",
             groundCallsign: "",
             towerCallsigns: [
-                "Boltic Approach",
-                "Boltic Director",
-                "Boltic Radar",
                 "Boltic Tower",
             ],
             hasGround: false,
@@ -162,13 +248,74 @@ function generateAirports(): Airport[] {
                 {
                     author: "Official",
                     link: "https://github.com/Treelon/ptfs-charts/tree/main/Rockford/Boltic%20Airfield"
+                },
+                {
+                    author: "24scope",
+                    link: "https://24scope.zedruc.net",
+                    sids: [
+                        {
+                            name: "KENED1A",
+                            runways: ["01"],
+                            route: "ICTAM KENED"
+                        },
+                        {
+                            name: "SETHR1A",
+                            runways: ["01"],
+                            route: "HAWFA SETHR"
+                        },
+                        {
+                            name: "LAVNO1A",
+                            runways: ["01"],
+                            route: "BLA LAVNO"
+                        },
+                        {
+                            name: "LAVNO1B",
+                            runways: ["19"],
+                            route: "RFD LAVNO"
+                        },
+                        {
+                            name: "GODLU1A",
+                            runways: ["01"],
+                            route: "RFD GODLU"
+                        },
+                        {
+                            name: "GODLU1B",
+                            runways: ["19"],
+                            route: "RFD GODLU"
+                        },
+                        {
+                            name: "PEPUL1B",
+                            runways: ["19"],
+                            route: "MOGTA PEPUL"
+                        },
+                        {
+                            name: "EXMOR1B",
+                            runways: ["19"],
+                            route: "GRY EXMOR"
+                        },
+                        {
+                            name: "BEANS1A",
+                            runways: ["01"],
+                            route: "MLR BEANS"
+                        },
+                        {
+                            name: "BEANS1B",
+                            runways: ["19"],
+                            route: "LOGAN BEANS"
+                        },
+                        {
+                            name: "BUCFA1A",
+                            runways: ["01"],
+                            route: "ICTAM BUCFA"
+                        }
+                    ]
                 }
             ],
             generalInfo: "Location: Rockford PTFS\nICAO/IATA: IBLT / BOL\nLat/Long: N41° 44.8', W000° 00.9'\nElevation: 0 ft\n\nAirport Use: Public",
             runwayInfo: [
                 {
                     name1: "19",
-                    name2: "1",
+                    name2: "01",
                     length: 1378,
                     type:"concrete"
                 }
@@ -181,11 +328,6 @@ function generateAirports(): Airport[] {
             groundCallsign: "Rockford Ground",
             towerCallsigns: [
                 "Rockford Centre",
-                "Rockford Approach",
-                "Rockford Centre",
-                "Rockford Control",
-                "Rockford Director",
-                "Rockford Radar",
                 "Rockford Tower",
             ],
             hasGround: true,
@@ -196,393 +338,101 @@ function generateAirports(): Airport[] {
                 {
                     author: "Official",
                     link: "https://github.com/Treelon/ptfs-charts/tree/main/Rockford/Greater%20Rockford",
+                    sids: []
+                },
+                {
+                    author: "AeroNav",
+                    link: "https://aeronav.space/app#IRFD/19-01",
                     sids: [
                         {
-                            name: "INTER1A",
-                            runways: [
-                                "36L"
-                            ],
-                            transitions: [
-                                "REAPR",
-                                "LOGAN",
-                                "DEATH"
-                            ]        
+                            name: "DARRK3",
+                            runways: ["07L", "07C", "07R", "25L", "25C", "25R"],
+                            transitions: ["SPACE", "SEEKS"]
                         },
                         {
-                            name: "INTER1B",
-                            runways: [
-                                "36R"
-                            ],
-                            transitions: [
-                                "REAPR",
-                                "LOGAN",
-                                "DEATH"
-                            ]        
+                            name: "KENED2",
+                            runways: ["07L", "07C", "07R", "25L", "25C", "25R"],
+                            transitions: ["RENDR", "JOOPY", "DINER"]
                         },
                         {
-                            name: "INTER1C",
-                            runways: [
-                                "18R",
-                                "18L"
-                            ],
-                            transitions: [
-                                "REAPR",
-                                "LOGAN",
-                                "DEATH"
-                            ]        
+                            name: "LOGAN4",
+                            runways: ["25L", "25C", "25R"],
+                            transitions: ["RENDR", "DINER"]
                         },
                         {
-                            name: "KEN1A",
-                            runways: [
-                                "36L",
-                                "36R"
-                            ]       
+                            name: "OSHNN1",
+                            runways: ["25L", "25C", "25R"],
+                            transitions: ["SILVA", "CYRIL", "GRASS"]
                         },
                         {
-                            name: "KEN1B",
-                            runways: [
-                                "18R"
-                            ]   
+                            name: "RFD6",
+                            runways: ["07L", "07C", "07R", "25L", "25C", "25R"]
                         },
                         {
-                            name: "KEN1C",
-                            runways: [
-                                "18L"
-                            ]       
+                            name: "TRN1",
+                            runways: ["25L", "25C", "25R"],
+                            transitions: ["SILVA", "CYRIL", "GRASS"]
                         },
+                        {
+                            name: "WNNDY3",
+                            runways: ["07L", "07C", "07R"],
+                            transitions: ["NARXX", "SILVA"]
+                        }
                     ]
                 },
                 {
-                    author: "sanderli25",
-                    link: "https://drive.google.com/file/d/1I-oucFK61M6QdSFdEPYWQ3P9dRZ8D7Jl/view"
-                },
-                {
-                    author: "Nikita39Gamer",
-                    link: "https://drive.google.com/file/d/1Kg7IaeCuovKrtfTduSCsmhsjWTiFDSV_/view",
+                    author: "24scope",
+                    link: "https://24scope.zedruc.net",
                     sids: [
                         {
-                            name: "GUESS1A",
-                            runways: [
-                                "36L"
-                            ],
-                            route: "EASTN GUESS"
+                            name: "INDEX1A",
+                            runways: ["07C", "07L", "07R"],
+                            route: "HAWFA INDEX"
                         },
                         {
-                            name: "GUESS1B",
-                            runways: [
-                                "36R"
-                            ], route:"EASTN GUESS"
-                        },
-                        {
-                            name: "GUESS1C",
-                            runways: [
-                                "18R"
-                            ],route: "BLA HELPR WAREZ PARTS GUESS"
-                        },
-                        {
-                            name: "GUESS1D",
-                            runways: [
-                                "18L"
-                            ],route: "BLA HELPR WAREZ PARTS GUESS"
-                        },
-                        {
-                            name: "WELSH3A",
-                            runways: [
-                                "36L"
-                            ],route: "EASTN KEN WELSH"
-                        },
-                        {
-                            name: "WELSH3B",
-                            runways: [
-                                "36R"
-                            ],route:"EASTN KEN WELSH"
-                        },
-                        {
-                            name: "WELSH3C",
-                            runways: [
-                                "18R"
-                            ],route:"BLA TRN STOOD RESTS WELSH"
-                        },
-                        {
-                            name: "WELSH3D",
-                            runways: [
-                                "18L"
-                            ],route:"BLA TRN STOOD RESTS WELSH"
-                        },
-                        {
-                            name: "INDEX4A",
-                            runways: [
-                                "36L"
-                            ],route:"EASTN INDEX"
-                        },
-                        {
-                        
-                            name: "INDEX4B",
-                        
-                            runways: [
-                            
-                                "36R"
-                            
-                            ],route:"EASTN INDEX"
-                        
-                        },
-                        {
-                        
-                            name: "INDEX4C",
-                        
-                            runways: [
-                                "18R"
-                            ],route:"BLA TRN STOOD RESTS INDEX"
-                        },
-                        {
-                            name: "INDEX4D",
-                            runways: [
-                                "18L"
-                            ],route:"BLA TRN STOOD RESTS INDEX"
-                        },
-                        {
-                            name: "SEEKS1A",
-                            runways: [
-                                "36L"
-                            ],route:"EASTN ROK BEANS SEEKS"
-                        },
-                        {
-                            name: "SEEKS1B",
-                            runways: [
-                                "36R"
-                            ],route:"EASTN ROK BEANS SEEKS"
-                        },
-                        {
-                            name: "SEEKS1C",
-                            runways: [
-                                "18R"
-                            ],route:"BLA HELPR SEEKS"
-                        },
-                        {
-                            name: "SEEKS1D",
-                            runways: [
-                                "18L"
-                            ],route:"BLA HELPR SEEKS"
+                            name: "INDEX1B",
+                            runways: ["25C", "25L", "25R"],
+                            route: "HAWFA INDEX"
                         },
                         {
                             name: "SETHR1A",
-                            runways: [
-                                "36L"
-                            ],route:"EASTN RESTS SETHR"
-                        },
-                        {
-                            name: "SETHR1B",
-                            runways: [
-                                "36R"
-                            ],route:"EASTN RESTS SETHR"
-                        },
-                        {
-                            name: "SETHR1C",
-                            runways: [
-                                "18R"
-                            ],route:"BLA TRN HMS SETHR"
-                        },
-                        {
-                            name: "SETHR1D",
-                            runways: [
-                                "18L"
-                            ],route:"BLA TRN HMS SETHR"
+                            runways: ["07C", "07L", "07R"],
+                            route: "LAVNO SETHR"
                         },
                         {
                             name: "JAMSI1A",
-                            runways: [
-                                "36L"
-                            ],route:"EASTN RESTS HMS JAMSI"
-                        },
-                        {
-                            name: "JAMSI1B",
-                            runways: [
-                                "36R"
-                            ],route:"EASTN RESTS HMS JAMSI"
-                        },
-                        {
-                            name: "JAMSI1C",
-                            runways: [
-                                "18R"
-                            ],route:"BLA TRN SAVES JAMSI"
-                        },
-                        {
-                            name: "JAMSI1D",
-                            runways: [
-                                "18L"
-                            ],route:"BLA TRN SAVES JAMSI"
+                            runways: ["07C", "07L", "07R"],
+                            route: "JAMSI"
                         },
                         {
                             name: "LAZER1A",
-                            runways: [
-                                "36L"
-                            ],route:"EASTN RESTS HMS LAZER"
+                            runways: ["07C", "07L", "07R"],
+                            route: "LAZER"
                         },
                         {
-                            name: "LAZER1B",
-                            runways: [
-                                "36R"
-                            ],route:"EASTN RESTS HMS LAZER"
+                            name: "ODOKU1B",
+                            runways: ["25C", "25L", "25R"],
+                            route: "TRN ODOKU"
                         },
                         {
-                            name: "LAZER1C",
-                            runways: [
-                                "18R"
-                            ],route:"BLA TRN SAVES LAZER"
+                            name: "PEPUL1B",
+                            runways: ["25C", "25L", "25R"],
+                            route: "PEPUL"
                         },
                         {
-                            name: "LAZER1D",
-                            runways: [
-                                "18L"
-                            ],route:"BLA TRN SAVES LAZER"
-                        
-                        }
-
-                    ]
-                },
-                {
-                    author: "makiwasmyidea",
-                    link: "https://docs.google.com/document/d/1pOfIhQ9z6HSgFNjIMryd_FWwF_FgkAPvhK5xerOBex4/edit"
-                },
-                {
-                    author: "DarthD3NN15",
-                    link: "https://docs.google.com/presentation/d/1kc8pIQMEukO_meQ05yavOX1EFDbLqJTyxv5jA9p-m3s/edit#slide=id.g1f43ba55dbd_0_131"
-                },
-                {
-                    author: "userwastaken",
-                    link: "https://docs.google.com/document/d/1AR-TLLS1S5H0SjDFCsiWKKQ4HTi87JUkU80ij4i-wPc/edit#heading=h.hev5tuk6ocb6"
-                },
-                {
-                    author: "Eastern",
-                    link: "https://docs.google.com/presentation/d/1mKn1mwti1rA8t6xXGBXQxVmVycgxuUWWLaaHpiJg-d4/edit#slide=id.g1111f78b68b_0_154"
-                },
-                {
-                    author: "Aloha516",
-                    link: "https://drive.google.com/file/d/14L3ZEegJfXIli1xn_QBIyJeTQPurHTr0/view"
-                },
-                {
-                    author: "EzyDubbs",
-                    link: "https://drive.google.com/file/d/13WTsIv4FbnUhUoDJzXyw1ZV3_fGqbjBF/view",
-                    sids: [
-                        {
-                            name: "GUESS1S",
-                            runways: [
-                                "36L"
-                            ],route:"GUESS"
+                            name: "LOGAN1B",
+                            runways: ["25C", "25L", "25R"],
+                            route: "MOGTA LOGAN"
                         },
                         {
-                            name: "GUESS1Z",
-                            runways: [
-                                "36R"
-                            ],route:"GUESS"
+                            name: "ICTAM1A",
+                            runways: ["07C", "07L", "07R"],
+                            route: "QUEEN ICTAM"
                         },
                         {
-                            name: "GUESS1R",
-                            runways: [
-                                "18R"
-                            ],route:"ROK GUESS"
-                        },
-                        {
-                            name: "GUESS1Y",
-                            runways: [
-                                "18L"
-                            ],route:"ROK GUESS"
-                        },
-                        {
-                            name: "WELSH1S",
-                            runways: [
-                                "36L"
-                            ],route:"WELSH"
-                        },
-                        {
-                            name: "WELSH1Z",
-                            runways: [
-                                "36R"
-                            ],route:"WELSH"
-                        },
-                        {
-                            name: "WELSH1R",
-                            runways: [
-                                "18R"
-                            ],route:"ROK WELSH"
-                        },
-                        {
-                            name: "WELSH1Y",
-                            runways: [
-                                "18L"
-                            ],route:"ROK WELSH"
-                        },
-                        {
-                            name: "INDEX1S",
-                            runways: [
-                                "36L"
-                            ],route:"INDEX"
-                        },
-                        {
-                            name: "INDEX1Z",
-                            runways: [
-                                "36R"
-                            ],route:"INDEX"
-                        },
-                        {
-                            name: "INDEX1R",
-                            runways: [
-                                "18R"
-                            ],route:"ROK INDEX"
-                        },
-                        {
-                            name: "INDEX1Y",
-                            runways: [
-                                "18L"
-                            ],route:"ROK INDEX"
-                        },
-                        {
-                            name: "SETHR1S",
-                            runways: [
-                                "36L"
-                            ],route:"SETHR"
-                        },
-                        {
-                            name: "SETHR1Z",
-                            runways: [
-                                "36R"
-                            ],route:"SETHR"
-                        },
-                        {
-                            name: "SETHR1R",
-                            runways: [
-                                "18R"
-                            ],route:"SETHR"
-                        },
-                        {
-                            name: "SETHR1Y",
-                            runways: [
-                                "18L"
-                            ],route:"SETHR"
-                        },
-                        {
-                            name: "LAZER1S",
-                            runways: [
-                                "36L"
-                            ],route:"LAZER"
-                        },
-                        {
-                            name: "LAZER1Z",
-                            runways: [
-                                "36R"
-                            ],route:"LAZER"
-                        },
-                        {
-                            name: "LAZER1R",
-                            runways: [
-                                "18R"
-                            ],route:"LAZER"
-                        },
-                        {
-                            name: "LAZER1Y",
-                            runways: [
-                                "18L"
-                            ],route:"LAZER"
+                            name: "ICTAM1B",
+                            runways: ["25C", "25L", "25R"],
+                            route: "BLA ICTAM"
                         }
                     ]
                 }
@@ -592,83 +442,28 @@ function generateAirports(): Airport[] {
                 {
                     name1: "25R",
                     name2: "07L",
-                    length: 3048,
+                    length: 3408,
                     type: "concrete"
                 },
                 {
                     name1: "25C",
-                    name2: "06C",
+                    name2: "07C",
                     length: 3680,
                     type: "concrete"
                 },            
                 {
                     name1: "25L",
                     name2: "07R",
-                    length: 3197,
+                    length: 3917,
                     type: "concrete"
                 }
 			],
-            commsInfo: "ATIS: 127.600\nRockford Delivery: 128.400\nRockford Ground: 120.400\nRockford Tower: 118.100\nRockford Departure: 121.000\nRockford Centre: 124.850",
+            commsInfo: "Rockford Ground: 120.400\nRockford Tower: 118.100\nRockford Centre: 124.850",
             topDowns: [
                 "IGAR",
                 "IMLR",
                 "IBLT",
-                "ITRC",
-                "OWO"
-            ]
-        },
-        {
-            code: "IGRV",
-            friendlyName: "Grindavik Airport",
-            groundCallsign: "",
-            towerCallsigns: [
-                "Keflavik Control",
-                "Grindavik Approach",
-                "Grindavik Centre",
-                "Grindavik Control",
-                "Grindavik Director",
-                "Grindavik Radar",
-                "Grindavik Tower",
-            ],
-            hasGround: false,
-            defaultTowerFrequency: "126.750",
-            defaultGroundFrequency: "",
-            maxAcft: "B787/A350/MD11",
-            chartPacks: [
-                {
-                    author: "Official",
-                    link: "https://github.com/Treelon/ptfs-charts/tree/main/Grindavik/Grindavik"
-                },
-                {
-                    author: "sander25",
-                    link: "https://cdn.discordapp.com/attachments/876914987715686440/888886462848831508/UGDK_CHARTS.pdf"
-                },
-                {
-                    author: "EzyDubbs",
-                    link: "https://drive.google.com/file/d/1FWfJotQk2yKI03Kg43M5RQlzisdlDEql/view"
-                },
-                {
-                    author: "ATC24MobileMaster, Pro_Gamer7089",
-                    link: "https://drive.google.com/file/d/1WNxb-d3gxIqPhtncoM3hDbALfMfuIdDS/view"
-                },
-                {
-                    author: "nova_av",
-                    link: "https://drive.google.com/file/d/1G4M1CGxjXO688x-l7WBnD8UfhiLq2yrB/view"
-                }
-            ],
-            generalInfo: "Location: Grindavik PTFS\nICAO/IATA: IGRV / GVK\nLat/Long: N41° 50.2', W000° 10.6'\nElevation: 0 ft\n\nAirport Use: Public",
-            runwayInfo: [
-                {
-                    name1: "06",
-                    name2: "24",
-                    length: 2392,
-                    type: "concrete"
-                }
-			],
-            commsInfo: "ATIS: 128.300\nGrindavik Ground: 121.900\nGrindavik Tower: 118.300\nGrindavik Departure: 119.300\nKeflavik Control: 126.750",
-            topDowns:
-            [
-                "TVO"
+                "ITRC"
             ]
         },
         {
@@ -676,9 +471,6 @@ function generateAirports(): Airport[] {
             friendlyName: "Henstridge Airfield",
             groundCallsign: "",
             towerCallsigns: [
-                "Henstridge Approach",
-                "Henstridge Director",
-                "Henstridge Radar",
                 "Henstridge Tower",
             ],
             hasGround: false,
@@ -689,6 +481,52 @@ function generateAirports(): Airport[] {
                 {
                     author: "Official",
                     link: "https://github.com/Treelon/ptfs-charts/tree/main/Cyprus/Henstridge"
+                },
+                {
+                    author: "24scope",
+                    link: "https://24scope.zedruc.net",
+                    sids: [
+                        {
+                            name: "GRASS1B",
+                            runways: ["35"],
+                            route: "AQWRT GRASS"
+                        },
+                        {
+                            name: "KINDL1A",
+                            runways: ["17"],
+                            route: "MCD KINDL"
+                        },
+                        {
+                            name: "KINDL1B",
+                            runways: ["35"],
+                            route: "LCK KINDL"
+                        },
+                        {
+                            name: "HUNTR1A",
+                            runways: ["17"],
+                            route: "MCD HUNTR"
+                        },
+                        {
+                            name: "HUNTR1B",
+                            runways: ["35"],
+                            route: "MCD HUNTR"
+                        },
+                        {
+                            name: "MASEV1A",
+                            runways: ["17"],
+                            route: "MASEV"
+                        },
+                        {
+                            name: "REAPR1B",
+                            runways: ["35"],
+                            route: "CANDL REAPR"
+                        },
+                        {
+                            name: "LAZER1B",
+                            runways: ["35"],
+                            route: "AQWRT LAZER"
+                        }
+                    ]
                 }
             ],
             generalInfo: "Location: Rockford PTFS\nICAO/IATA: IHEN / HEN\nLat/Long: N41° 37.0', W000° 07.6'\nElevation: 1 ft\n\nAirport Use: Public",
@@ -700,7 +538,7 @@ function generateAirports(): Airport[] {
                     type: "concrete"
                 }
 			],
-            commsInfo: "Henstridge Tower: 130.250\nRockford Centre: 124.850",
+            commsInfo: "Henstridge Tower: 130.250\nLazarus Centre: 126.300",
         },
         {
             code: "IZOL",
@@ -708,11 +546,7 @@ function generateAirports(): Airport[] {
             groundCallsign: "Izolirani Ground",
             towerCallsigns: [
                 "Norsom Centre",
-                "Izolirani Approach",
                 "Izolirani Centre",
-                "Izolirani Control",
-                "Izolirani Director",
-                "Izolirani Radar",
                 "Izolirani Tower",
             ],
             hasGround: true,
@@ -735,6 +569,57 @@ function generateAirports(): Airport[] {
                 {
                     author: "Midwest Avgeek",
                     link: "https://docs.google.com/document/d/19f9w2uE7vqwLBLlbKrfc8_NZlEcDr4I34SKGN0dfub0/edit"
+                },
+                {
+                    author: "24scope",
+                    link: "https://24scope.zedruc.net",
+                    sids: [
+                        {
+                            name: "ROSMO1B",
+                            runways: ["28"],
+                            route: "ROSMO"
+                        },
+                        {
+                            name: "LLIME1A",
+                            runways: ["10"],
+                            route: "MORRD LLIME"
+                        },
+                        {
+                            name: "ABSRS1A",
+                            runways: ["10"],
+                            route: "DIZZI ABSRS"
+                        },
+                        {
+                            name: "CHAIN1A",
+                            runways: ["10"],
+                            route: "BILLO CHAIN"
+                        },
+                        {
+                            name: "DETOX1A",
+                            runways: ["10"],
+                            route: "BILLO DETOX"
+                        },
+                        {
+                            name: "JUSTY1A",
+                            runways: ["10"],
+                            route: "JUSTY"
+                        },
+                        {
+                            name: "JUSTY1B",
+                            runways: ["28"],
+                            route: "JUSTY"
+                        },
+                        {
+                            name: "CYRIL1B",
+                            runways: ["28"],
+                            route: "TRESN CYRIL"
+                        },
+                        {
+                            name: "DUNKS1B",
+                            runways: ["28"],
+                            route: "TRESN DUNKS"
+                        }
+                    ]
                 }
             ],
             generalInfo: "Location: Izolirani PTFS\nICAO/IATA: IZOL / IZO\nLat/Long: N41° 48.1', W000° 16.1'\nElevation: 0 ft\n\nAirport Use: Public",
@@ -746,7 +631,7 @@ function generateAirports(): Airport[] {
                     type: "concrete"
                 }
 			],
-            commsInfo: "ATIS: 127.800\nIzolirani Delivery: 128.200\nIzolirani Ground: 121.900\nIzolirani Tower: 118.700\nIzolirani Departure: 124.300\nNorsom Centre: 125.650",
+            commsInfo: "Izolirani Ground: 121.900\nIzolirani Tower: 118.700\nNorsom Centre: 125.650",
             topDowns: [
                 "IJAF",
                 "ISCM"
@@ -758,11 +643,7 @@ function generateAirports(): Airport[] {
             groundCallsign: "Larnaca Ground",
             towerCallsigns: [
                 "Lazarus Centre",
-                "Larnaca Approach",
                 "Larnaca Centre",
-                "Larnaca Control",
-                "Larnaca Director",
-                "Larnaca Radar",
                 "Larnaca Tower",
             ],
             hasGround: true,
@@ -773,6 +654,30 @@ function generateAirports(): Airport[] {
                 {
                     author: "Official",
                     link: "https://github.com/Treelon/ptfs-charts/tree/main/Cyprus/Larnaca"
+                },
+                {
+                    author: "AeroNav",
+                    link: "https://aeronav.space/app#ILAR/19-01",
+                    sids: [
+                        {
+                            name: "GRASS1",
+                            runways: ["24"],
+                            transitions: ["ANYMS", "RENTS"]
+                        },
+                        {
+                            name: "LCK1",
+                            runways: ["06", "24"]
+                        },
+                        {
+                            name: "ODOKU1",
+                            runways: ["06", "24"]
+                        },
+                        {
+                            name: "RENTS1",
+                            runways: ["06"],
+                            transitions: ["CAWZE", "ANYMS", "JUSTY"]
+                        }
+                    ]
                 },
                 {
                     author: "Aloha516",
@@ -838,6 +743,67 @@ function generateAirports(): Airport[] {
                 {
                     author: "greek_dutchman",
                     link: "https://docs.google.com/document/d/1i9q2jla0cXq6Vq-IkLihjkzqu-s3Q1e_EyPWAo3mxso/edit"
+                },
+                {
+                    author: "24scope",
+                    link: "https://24scope.zedruc.net",
+                    sids: [
+                        {
+                            name: "CLEAR1A",
+                            runways: ["06"],
+                            route: "GRASS CLEAR"
+                        },
+                        {
+                            name: "CLEAR1B",
+                            runways: ["24"],
+                            route: "GRASS CLEAR"
+                        },
+                        {
+                            name: "KINDL1A",
+                            runways: ["06"],
+                            route: "KINDL"
+                        },
+                        {
+                            name: "JACKI1A",
+                            runways: ["06"],
+                            route: "JACKI"
+                        },
+                        {
+                            name: "HUNTR1A",
+                            runways: ["06"],
+                            route: "HUNTR"
+                        },
+                        {
+                            name: "FORCE1A",
+                            runways: ["06"],
+                            route: "MCD FORCE"
+                        },
+                        {
+                            name: "FORCE1B",
+                            runways: ["24"],
+                            route: "MCD FORCE"
+                        },
+                        {
+                            name: "CANDL1B",
+                            runways: ["24"],
+                            route: "AQWRT CANDL"
+                        },
+                        {
+                            name: "LAZER1B",
+                            runways: ["24"],
+                            route: "LAZER"
+                        },
+                        {
+                            name: "ANYMS1A",
+                            runways: ["06"],
+                            route: "GRASS ANYMS"
+                        },
+                        {
+                            name: "ANYMS1B",
+                            runways: ["24"],
+                            route: "GRASS ANYMS"
+                        }
+                    ]
                 }
             ],
             generalInfo: "Location: Cyprus PTFS\nICAO/IATA: ILAR / LCA\nLat/Long: N41° 39.5', E000° 08.8'\nElevation: 1 ft\n\nAirport Use: Public",
@@ -849,7 +815,7 @@ function generateAirports(): Airport[] {
                     type: "concrete"
                 }
 			],
-            commsInfo: "ATIS: 126.550\nLarnaca Delivery: 120.575\nLarnaca Ground: 119.4\nLarnaca Tower: 121.200\nLarnaca Departure: 130.200\nLazarus Centre: 126.300",
+            commsInfo: "Larnaca Ground: 119.400\nLarnaca Tower: 121.200\nLazarus Centre: 126.300",
             topDowns: [
                 "IBAR",
                 "IHEN",
@@ -862,9 +828,6 @@ function generateAirports(): Airport[] {
             friendlyName: "Lukla Airport",
             groundCallsign: "",
             towerCallsigns: [
-                "Lukla Approach",
-                "Lukla Director",
-                "Lukla Radar",
                 "Lukla Tower",
             ],
             hasGround: false,
@@ -893,9 +856,6 @@ function generateAirports(): Airport[] {
             friendlyName: "McConnell AFB",
             groundCallsign: "",
             towerCallsigns: [
-                "McConnell Approach",
-                "McConnell Director",
-                "McConnell Radar",
                 "McConnell Tower",
             ],
             hasGround: false,
@@ -904,8 +864,54 @@ function generateAirports(): Airport[] {
             maxAcft: "N/A",
             chartPacks: [
                 {
-                    author: "N/A",
-                    link: "N/A"
+                    author: "Official",
+                    link: "https://github.com/Treelon/ptfs-charts/tree/main/Cyprus/McConnell"
+                },
+                {
+                    author: "AeroNav",
+                    link: "https://aeronav.space/app#IIAB/39-01",
+                    sids: [
+                        {
+                            name: "IAB1",
+                            runways: ["09L", "09R", "27L", "27R"]
+                        }
+                    ]
+                },
+                {
+                    author: "24scope",
+                    link: "https://24scope.zedruc.net",
+                    sids: [
+                        {
+                            name: "GRASS1B",
+                            runways: ["27L", "27R"],
+                            route: "LCK GRASS"
+                        },
+                        {
+                            name: "KINDL1A",
+                            runways: ["09L", "09R"],
+                            route: "PFO KINDL"
+                        },
+                        {
+                            name: "MUONE1A",
+                            runways: ["09L", "09R"],
+                            route: "HUNTR MUONE"
+                        },
+                        {
+                            name: "MASEV1A",
+                            runways: ["09L", "09R"],
+                            route: "MASEV"
+                        },
+                        {
+                            name: "CANDL1B",
+                            runways: ["27L", "27R"],
+                            route: "CANDL"
+                        },
+                        {
+                            name: "LAZER1B",
+                            runways: ["27L", "27R"],
+                            route: "AQWRT LAZER"
+                        }
+                    ]
                 }
             ],
             generalInfo: "",
@@ -913,16 +919,13 @@ function generateAirports(): Airport[] {
                 {name1:"27L",name2:"09R",length:4329,type:"concrete"},
                 {name1:"27R",name2:"09L",length:4329,type:"concrete"}
             ],
-            commsInfo: ""
+            commsInfo: "McConnell Tower: 127.250\nLazarus Centre: 126.300"
         },
         {
             code: "IMLR",
             friendlyName: "Mellor",
             groundCallsign: "",
             towerCallsigns: [
-                "Mellor Approach",
-                "Mellor Director",
-                "Mellor Radar",
                 "Mellor Tower",
             ],
             hasGround: false,
@@ -935,41 +938,103 @@ function generateAirports(): Airport[] {
                     link: "https://github.com/Treelon/ptfs-charts/tree/main/Rockford/Mellor"
                 },
                 {
-                    author: "EzyDubbs",
-                    link: "https://drive.google.com/file/d/1u0f6131yt_nA83RYKm5cy6f1SzfOOxTu/view"
+                    author: "AeroNav",
+                    link: "https://aeronav.space/app#IMLR/29-01",
+                    sids: [
+                        {
+                            name: "BEANS3",
+                            runways: ["25"],
+                            transitions: ["SPACE", "SEEKS"]
+                        },
+                        {
+                            name: "HAWFA1",
+                            runways: ["07", "25"],
+                            transitions: ["OCEEN", "ANYMS"]
+                        },
+                        {
+                            name: "KENED2",
+                            runways: ["07", "25"],
+                            transitions: ["RENDR", "DINER"]
+                        },
+                        {
+                            name: "MLR1",
+                            runways: ["07", "25"]
+                        },
+                        {
+                            name: "SAWPE1",
+                            runways: ["07"],
+                            transitions: ["SPACE", "BEANS"]
+                        }
+                    ]
                 },
                 {
-                    author: "DarthD3NN15",
-                    link: "https://docs.google.com/presentation/d/1s72z-fRBtVsDE4fGcTyIMWNbrVF7_i9ja8K4PDA1MWc/edit#slide=id.p"
-                },
-                {
-                    author: "SQD_Yeet, sanderli25",
-                    link: "https://docs.google.com/presentation/d/1OVEz2Zq1MzEr9_kDXYxo_t82d-bHchD_MJXi38d8IWk/edit#slide=id.gc6f90357f_0_0"
-                },
-                {
-                    author: "Jeffersen",
-                    link: "https://formicacidgd.github.io/atisgen/IMLR_Chart_Jeffersen.png"
+                    author: "24scope",
+                    link: "https://24scope.zedruc.net",
+                    sids: [
+                        {
+                            name: "ENDER1A",
+                            runways: ["07"],
+                            route: "BUCFA ENDER"
+                        },
+                        {
+                            name: "KENED1A",
+                            runways: ["07"],
+                            route: "KENED"
+                        },
+                        {
+                            name: "HAWFA1A",
+                            runways: ["07"],
+                            route: "ICTAM HAWFA"
+                        },
+                        {
+                            name: "MOGTA1A",
+                            runways: ["07"],
+                            route: "MOGTA"
+                        },
+                        {
+                            name: "EXMOR1B",
+                            runways: ["25"],
+                            route: "LOGAN EXMOR"
+                        },
+                        {
+                            name: "SEEKS1B",
+                            runways: ["25"],
+                            route: "BEANS SEEKS"
+                        },
+                        {
+                            name: "SPACE1B",
+                            runways: ["25"],
+                            route: "SAWPE SPACE"
+                        },
+                        {
+                            name: "SUNST1A",
+                            runways: ["07"],
+                            route: "BUCFA SUNST"
+                        },
+                        {
+                            name: "SUNST1B",
+                            runways: ["25"],
+                            route: "SUNST"
+                        }
+                    ]
                 }
             ],
             generalInfo: "Location: Rockford PTFS\nICAO/IATA: IMLR / MEL\nLat/Long: N41° 43.3', W000° 00.1'\nElevation: 0 ft\n\nAirport Use: Public",
             runwayInfo: [
                 {
-                    name1: "7",
+                    name1: "07",
                     name2: "25",
                     length: 2997,
                     type: "concrete"
                 }
 			],
-            commsInfo: "ATIS: 126.030\nMellor Delivery: 121.930\nMellor Tower: 133.850\nMellor Radar: 125.650\nRockford Centre: 124.850",
+            commsInfo: "Mellor Tower: 133.850\nRockford Centre: 124.850",
         },
         {
             code: "IPAP",
             friendlyName: "Paphos",
             groundCallsign: "",
             towerCallsigns: [
-                "Paphos Approach",
-                "Paphos Director",
-                "Paphos Radar",
                 "Paphos Tower",
             ],
             hasGround: false,
@@ -982,6 +1047,21 @@ function generateAirports(): Airport[] {
                     link: "https://github.com/Treelon/ptfs-charts/tree/main/Cyprus/Paphos"
                 },
                 {
+                    author: "AeroNav",
+                    link: "https://aeronav.space/app#IPAP/29-01",
+                    sids: [
+                        {
+                            name: "KIN1",
+                            runways: ["17", "35"],
+                            transitions: ["ANYMS", "RENTS", "GRASS", "DEL", "JUSTY"]
+                        },
+                        {
+                            name: "PFO1",
+                            runways: ["17", "35"]
+                        }
+                    ]
+                },
+                {
                     author: "sanderli25",
                     link: "https://drive.google.com/file/d/1feK0t-bD79o5PJTPlOhfe_0agf83xt9y/view"
                 },
@@ -992,6 +1072,62 @@ function generateAirports(): Airport[] {
                 {
                     author: "sweet_kid",
                     link: "https://drive.google.com/file/d/1Ckwrvr93OBZxEfpSwTzc75ALkCmjqsqr/view"
+                },
+                {
+                    author: "24scope",
+                    link: "https://24scope.zedruc.net",
+                    sids: [
+                        {
+                            name: "JUSTY1B",
+                            runways: ["35"],
+                            route: "KINDL JUSTY"
+                        },
+                        {
+                            name: "DETOX1B",
+                            runways: ["35"],
+                            route: "JACKI DETOX"
+                        },
+                        {
+                            name: "DEBUG1A",
+                            runways: ["17"],
+                            route: "BOBUX DEBUG"
+                        },
+                        {
+                            name: "DEBUG1B",
+                            runways: ["35"],
+                            route: "JACKI DEBUG"
+                        },
+                        {
+                            name: "MUONE1A",
+                            runways: ["17"],
+                            route: "MUONE"
+                        },
+                        {
+                            name: "ALTRS1A",
+                            runways: ["17"],
+                            route: "HUNTR ALTRS"
+                        },
+                        {
+                            name: "FORCE1A",
+                            runways: ["17"],
+                            route: "MCD FORCE"
+                        },
+                        {
+                            name: "AQWRT1A",
+                            runways: ["17"],
+                            route: "MCD AQWRT"
+                        },
+                        {
+                            name: "AQWRT1B",
+                            runways: ["35"],
+                            route: "LCK AQWRT"
+                        },
+                        {
+                            name: "RENTS1B",
+                            runways: ["35"],
+                            route: "KINDL RENTS"
+                        }
+                    ]
                 }
             ],
             generalInfo: "Location: Cyprus PTFS\nICAO/IATA: IPAP / PFO\nLat/Long: N41° 39.3', E000° 12.1'\nElevation: 95 ft\n\nAirport Use: Public",
@@ -1003,18 +1139,14 @@ function generateAirports(): Airport[] {
                     type: "concrete"
                 }
 			],
-            commsInfo: "ATIS: 127.325\nPaphos Ground: 120.800\nPaphos Tower: 119.900\nPaphos Departure: 130.625\nLazarus Centre: 126.300",
+            commsInfo: "Paphos Tower: 119.900\nLazarus Centre: 126.300",
         },
         {
             code: "IPPH",
             friendlyName: "Perth",
             groundCallsign: "Perth Ground",
             towerCallsigns: [
-                "Perth Approach",
                 "Perth Centre",
-                "Perth Control",
-                "Perth Director",
-                "Perth Radar",
                 "Perth Tower",
             ],
             hasGround: true,
@@ -1027,80 +1159,125 @@ function generateAirports(): Airport[] {
                     link: "https://github.com/Treelon/ptfs-charts/tree/main/Perth/Perth",
                 },
                 {
-                    author: "Natto, userwastaken, Nikita39Gamer",
-                    link: "https://docs.google.com/document/d/1sEOREpJL5TCAs7tejRn2Fm02Ai4IZV5uolC9cX65x3c/edit",
+                    author: "AeroNav",
+                    link: "https://aeronav.space/app#IPPH/19-01",
                     sids: [
                         {
-                            name: "KNIF1A",
-                            runways: [
-                                "11"
-                            ]
+                            name: "CAMEL2",
+                            runways: ["11", "29", "33"]
                         },
                         {
-                            name: "KNIF1B",
-                            runways: [
-                                "15"
-                            ]
+                            name: "DINER2",
+                            runways: ["11", "29", "33"]
                         },
                         {
-                            name: "KNIF1C",
-                            runways: [
-                                "29"
-                            ]
+                            name: "NARXX1",
+                            runways: ["11", "29", "33"]
                         },
                         {
-                            name: "KNIF1D",
-                            runways: [
-                                "33"
-                            ]
+                            name: "PER2",
+                            runways: ["11", "15", "29", "33"]
+                        }
+                    ]
+                },
+                {
+                    author: "24scope",
+                    link: "https://24scope.zedruc.net",
+                    sids: [
+                        {
+                            name: "CRAZY1C",
+                            runways: ["29"],
+                            route: "CROIS CRAZY"
                         },
                         {
-                            name: "ROM1A",
-                            runways: [
-                                "11"
-                            ]
+                            name: "CRAZY1D",
+                            runways: ["33"],
+                            route: "CROIS CRAZY"
                         },
                         {
-                            name: "ROM1B",
-                            runways: [
-                                "15"
-                            ]
+                            name: "WOTAN1A",
+                            runways: ["11"],
+                            route: "WELLS WOTAN"
                         },
                         {
-                            name: "ROM1C",
-                            runways: [
-                                "29"
-                            ]
+                            name: "WOTAN1D",
+                            runways: ["33"],
+                            route: "WELLS WOTAN"
                         },
                         {
-                            name: "ROM1D",
-                            runways: [
-                                "33"
-                            ]
+                            name: "NOONU1A",
+                            runways: ["11"],
+                            route: "BRAIN NOONU"
                         },
                         {
-                            name: "CAME1A",
-                            runways: [
-                                "11"
-                            ]
+                            name: "NOONU1B",
+                            runways: ["15"],
+                            route: "BRAIN NOONU"
                         },
                         {
-                            name: "CAME1B",
-                            runways: [
-                                "15"
-                            ]
+                            name: "TALIS1A",
+                            runways: ["11"],
+                            route: "TALIS"
                         },
                         {
-                            name: "CAME1C",
-                            runways: [
-                                "29"
-                            ]
+                            name: "TALIS1B",
+                            runways: ["15"],
+                            route: "ORG TALIS"
                         },
                         {
-                            name: "CAME1D",
-                            runways: [
-                                "33"
-                            ]
+                            name: "CAMEL1A",
+                            runways: ["11"],
+                            route: "ORG CAMEL"
+                        },
+                        {
+                            name: "CAMEL1B",
+                            runways: ["15"],
+                            route: "ORG CAMEL"
+                        },
+                        {
+                            name: "ROMAN1A",
+                            runways: ["11"],
+                            route: "ORG ROMAN"
+                        },
+                        {
+                            name: "ROMAN1B",
+                            runways: ["15"],
+                            route: "STRAX ROMAN"
+                        },
+                        {
+                            name: "ROMAN1C",
+                            runways: ["29"],
+                            route: "STRAX ROMAN"
+                        },
+                        {
+                            name: "ROMAN1D",
+                            runways: ["33"],
+                            route: "STRAX ROMAN"
+                        },
+                        {
+                            name: "ALLRY1B",
+                            runways: ["15"],
+                            route: "STRAX ALLRY"
+                        },
+                        {
+                            name: "ALLRY1C",
+                            runways: ["29"],
+                            route: "STRAX ALLRY"
+                        },
+                        {
+                            name: "ALLRY1D",
+                            runways: ["33"],
+                            route: "TINDR ALLRY"
+                        },
+                        {
+                            name: "HONDA1C",
+                            runways: ["29"],
+                            route: "CROIS HONDA"
+                        },
+                        {
+                            name: "HONDA1D",
+                            runways: ["33"],
+                            route: "CROIS HONDA"
                         }
                     ]
                 }
@@ -1116,14 +1293,13 @@ function generateAirports(): Airport[] {
                 {
                     name1: "15",
                     name2: "33",
-                    length: 3355,
+                    length: 3660,
                     type: "concrete"
                 }
 			],
-            commsInfo: "ATIS: 123.800\nPerth Delivery: 118.550\nPerth Ground: 121.700\nPerth Tower: 127.400\nPerth Departure: 118.700\nPerth Centre: 135.250",
+            commsInfo: "Perth Ground: 121.700\nPerth Tower: 127.400\nPerth Centre: 135.250",
             topDowns: [
-                "ILKL",
-                "SHV"
+                "ILKL"
             ]
         },
         {
@@ -1131,9 +1307,6 @@ function generateAirports(): Airport[] {
             friendlyName: "RAF Scampton",
             groundCallsign: "",
             towerCallsigns: [
-                "Scampton Approach",
-                "Scampton Director",
-                "Scampton Radar",
                 "Scampton Tower",
             ],
             hasGround: false,
@@ -1144,6 +1317,57 @@ function generateAirports(): Airport[] {
                 {
                     author: "Official",
                     link: "https://github.com/Treelon/ptfs-charts/tree/main/Izolirani/RAF%20Scampton"
+                },
+                {
+                    author: "24scope",
+                    link: "https://24scope.zedruc.net",
+                    sids: [
+                        {
+                            name: "KELLA1B",
+                            runways: ["31"],
+                            route: "SISTA KELLA"
+                        },
+                        {
+                            name: "UDMUG1A",
+                            runways: ["13"],
+                            route: "ROSMO UDMUG"
+                        },
+                        {
+                            name: "UDMUG1B",
+                            runways: ["31"],
+                            route: "ROSMO UDMUG"
+                        },
+                        {
+                            name: "MORRD1A",
+                            runways: ["13"],
+                            route: "MORRD"
+                        },
+                        {
+                            name: "DIZZI1A",
+                            runways: ["13"],
+                            route: "DIZZI"
+                        },
+                        {
+                            name: "DOGGO1A",
+                            runways: ["13"],
+                            route: "TRESN DOGGO"
+                        },
+                        {
+                            name: "CYRIL1B",
+                            runways: ["31"],
+                            route: "CYRIL"
+                        },
+                        {
+                            name: "CAMEL1B",
+                            runways: ["31"],
+                            route: "DUNKS CAMEL"
+                        },
+                        {
+                            name: "TALIS1B",
+                            runways: ["31"],
+                            route: "TALIS"
+                        }
+                    ]
                 }
             ],
             generalInfo: "Location: Izolirania PTFS\nICAO/IATA: ISCM / SCT\nLat/Long: N41° 51.1', E000° 13.3'\nElevation: 0 ft\n\nAirport Use: Military",
@@ -1162,9 +1386,6 @@ function generateAirports(): Airport[] {
             friendlyName: "Saba Airport",
             groundCallsign: "",
             towerCallsigns: [
-                "Saba Approach",
-                "Saba Director",
-                "Saba Radar",
                 "Saba Tower",
             ],
             hasGround: false,
@@ -1179,6 +1400,42 @@ function generateAirports(): Airport[] {
                 {
                     author: "MR. GEARZ",
                     link: "https://docs.google.com/document/d/17-uqDqJ1YzxvZDwtlduM8hGdPH-kCNxoDxdfBHoOhzE/edit"
+                },
+                {
+                    author: "24scope",
+                    link: "https://24scope.zedruc.net",
+                    sids: [
+                        {
+                            name: "CHILY1A",
+                            runways: ["07"],
+                            route: "CHILY"
+                        },
+                        {
+                            name: "HONDA1A",
+                            runways: ["07"],
+                            route: "CHILY HONDA"
+                        },
+                        {
+                            name: "PIPER1A",
+                            runways: ["07"],
+                            route: "LETSE PIPER"
+                        },
+                        {
+                            name: "PIPER1B",
+                            runways: ["25"],
+                            route: "LETSE PIPER"
+                        },
+                        {
+                            name: "SHIBA1B",
+                            runways: ["25"],
+                            route: "NIKON SHIBA"
+                        },
+                        {
+                            name: "SHELL1B",
+                            runways: ["25"],
+                            route: "NIKON SHELL"
+                        }
+                    ]
                 }
             ],
             generalInfo: "Location: Orenji PTFS\nICAO/IATA: IDCS / SAB\nLat/Long: N41° 03.0', E000° 1.0'\nElevation: 65 ft\n\nAirport Use: Public",
@@ -1190,7 +1447,7 @@ function generateAirports(): Airport[] {
                     type: "concrete"
                 }
 			],
-            commsInfo: "ATIS: 118.250\nSaba Tower: 118.250\nTokyo Control: 132.300",
+            commsInfo: "Saba Tower: 118.250\nTokyo Control: 132.300",
         },
         {
             code: "IBTH",
@@ -1198,11 +1455,7 @@ function generateAirports(): Airport[] {
             groundCallsign: "",
             towerCallsigns: [
                 "Sotaf Centre",
-                "Saint Barthelemy Approach",
                 "Saint Barthelemy Centre",
-                "Saint Barthelemy Control",
-                "Saint Barthelemy Director",
-                "Saint Barthelemy Radar",
                 "Saint Barthelemy Tower",
             ],
             hasGround: false,
@@ -1212,7 +1465,37 @@ function generateAirports(): Airport[] {
             chartPacks: [
                 {
                     author: "Official",
-                    link: "https://github.com/Treelon/ptfs-charts"
+                    link: "https://github.com/Treelon/ptfs-charts/tree/main/Saint%20Barthelemy/Saint%20Barthelemy"
+                },
+                {
+                    author: "AeroNav",
+                    link: "https://aeronav.space/app#IBTH/19-01",
+                    sids: [
+                        {
+                            name: "SBH1",
+                            runways: ["09", "27"]
+                        },
+                        {
+                            name: "MONTN1",
+                            runways: ["09"],
+                            transitions: ["DINER", "ROM", "OCEAN", "PYN"]
+                        },
+                        {
+                            name: "OCEAN1",
+                            runways: ["27"],
+                            transitions: ["ROM", "DINER", "PYN", "OCEAN"]
+                        },
+                        {
+                            name: "RES1",
+                            runways: ["27"],
+                            transitions: ["PIPER", "PROBE", "WELSH", "INDEX", "EASTN"]
+                        },
+                        {
+                            name: "VOX1",
+                            runways: ["09"],
+                            transitions: ["TALIS", "CAMEL", "DUNKS", "CYRIL"]
+                        }
+                    ]
                 },
                 {
                     author: "sweet_kid",
@@ -1227,8 +1510,65 @@ function generateAirports(): Airport[] {
                     link: "https://docs.google.com/presentation/d/1qJjS4HnvnP1u0j6ESnOqb-sGJIO_B0jFh1h10vsFWv0/edit#slide=id.p"
                 },
                 {
-                    author: "Sander25",
-                    link: "https://cdn.discordapp.com/attachments/876914987715686440/904124376457310228/IBTH_CHARTS.pdf"
+                    author: "24scope",
+                    link: "https://24scope.zedruc.net",
+                    sids: [
+                        {
+                            name: "ALLRY1B",
+                            runways: ["27"],
+                            route: "DINER ALLRY"
+                        },
+                        {
+                            name: "STRAX1A",
+                            runways: ["09"],
+                            route: "ROMAN STRAX"
+                        },
+                        {
+                            name: "STRAX1B",
+                            runways: ["27"],
+                            route: "DINER STRAX"
+                        },
+                        {
+                            name: "CAMEL1A",
+                            runways: ["09"],
+                            route: "VOICE CAMEL"
+                        },
+                        {
+                            name: "OCEEN1A",
+                            runways: ["09"],
+                            route: "OCEEN"
+                        },
+                        {
+                            name: "OCEEN1B",
+                            runways: ["27"],
+                            route: "GAVIN OCEEN"
+                        },
+                        {
+                            name: "SETHR1A",
+                            runways: ["09"],
+                            route: "GAVIN SETHR"
+                        },
+                        {
+                            name: "SETHR1B",
+                            runways: ["27"],
+                            route: "GAVIN SETHR"
+                        },
+                        {
+                            name: "KENED1B",
+                            runways: ["27"],
+                            route: "RESUC KENED"
+                        },
+                        {
+                            name: "INDEX1B",
+                            runways: ["27"],
+                            route: "RESUC INDEX"
+                        },
+                        {
+                            name: "JOOPY1B",
+                            runways: ["27"],
+                            route: "DINER JOOPY"
+                        }
+                    ]
                 }
             ],
             generalInfo: "Location: Saint Barthélemy PTFS\nICAO/IATA: IBTH / SBH\nLat/Long: N41° 50.8', E000° 4.2'\nElevation: 9 ft\n\nAirport Use: Public",
@@ -1240,24 +1580,23 @@ function generateAirports(): Airport[] {
                     type: "concrete"
                 }
 			],
-            commsInfo: "ATIS: 118.450\nSaint Barthelemy Tower: 118.700\nSotaf Centre: 128.600",
+            commsInfo: "Saint Barthelemy Tower: 118.600\nSotaf Centre: 128.600",
+            topDowns: [
+                "ISKP"
+            ]
         },
         {
             code: "ISAU",
             friendlyName: "Sauthemptona Airport",
-            groundCallsign: "Sauthemptona Ground",
+            groundCallsign: "",
             towerCallsigns: [
                 "Brighton Control",
-                "Sauthemptona Approach",
                 "Sauthemptona Centre",
-                "Sauthemptona Control",
-                "Sauthemptona Director",
-                "Sauthemptona Radar",
                 "Sauthemptona Tower",
             ],
-            hasGround: true,
+            hasGround: false,
             defaultTowerFrequency: "127.825",
-            defaultGroundFrequency: "130.880",
+            defaultGroundFrequency: "",
             maxAcft: "A320/B737/MD90",
             chartPacks: [
                 {
@@ -1265,12 +1604,105 @@ function generateAirports(): Airport[] {
                     link: "https://github.com/Treelon/ptfs-charts/tree/main/Sauthemptona/Sauthemptona"
                 },
                 {
-                    author: "Aloha516",
-                    link: "https://drive.google.com/file/d/11_ioZKaEt2Un1oyKa1R6WZ4hUjUFk7VL/view"
+                    author: "AeroNav",
+                    link: "https://aeronav.space/app#ISAU/19-01",
+                    sids: [
+                        {
+                            name: "BRDR1",
+                            runways: ["08", "26"],
+                            transitions: ["SAWPE", "BEANS"]
+                        },
+                        {
+                            name: "ECHHO1",
+                            runways: ["08", "26"],
+                            transitions: ["THACC", "SPACE"]
+                        },
+                        {
+                            name: "SAU1",
+                            runways: ["08", "26"],
+                            transitions: ["THACC", "SHREK", "SPACE", "BEANS", "ALDER"]
+                        },
+                        {
+                            name: "SAYOW1",
+                            runways: ["08"],
+                            transitions: ["GODLU", "ODOKU"]
+                        },
+                        {
+                            name: "ZZOOO1",
+                            runways: ["26"],
+                            transitions: ["GODLU", "ODOKU"]
+                        }
+                    ]
                 },
                 {
                     author: "userwastaken, Nikita39Gamer",
                     link: "https://docs.google.com/document/d/1iRG8S9p2bq99rgnofHK6_r0jtJqgXc1bj13W0IaBSzc/edit#heading=h.hev5tuk6ocb6"
+                },
+                {
+                    author: "24scope",
+                    link: "https://24scope.zedruc.net",
+                    sids: [
+                        {
+                            name: "SHREK1A",
+                            runways: ["08"],
+                            route: "GEORG SHREK"
+                        },
+                        {
+                            name: "SHREK1B",
+                            runways: ["26"],
+                            route: "KROTE SHREK"
+                        },
+                        {
+                            name: "THACC1A",
+                            runways: ["08"],
+                            route: "GEORG THACC"
+                        },
+                        {
+                            name: "THACC1B",
+                            runways: ["26"],
+                            route: "KROTE THACC"
+                        },
+                        {
+                            name: "SPACE1A",
+                            runways: ["08"],
+                            route: "GEORG SPACE"
+                        },
+                        {
+                            name: "SPACE1B",
+                            runways: ["26"],
+                            route: "KROTE SPACE"
+                        },
+                        {
+                            name: "BEANS1A",
+                            runways: ["08"],
+                            route: "SEEKS BEANS"
+                        },
+                        {
+                            name: "BEANS1B",
+                            runways: ["26"],
+                            route: "PACKT BARNI BEANS"
+                        },
+                        {
+                            name: "SAWPE1A",
+                            runways: ["08"],
+                            route: "SEEKS BEANS SAWPE"
+                        },
+                        {
+                            name: "SAWPE1B",
+                            runways: ["26"],
+                            route: "PACKT BARNI BEANS SAWPE"
+                        },
+                        {
+                            name: "ALDER1A",
+                            runways: ["08"],
+                            route: "BARNI ALDER"
+                        },
+                        {
+                            name: "ALDER1B",
+                            runways: ["26"],
+                            route: "PACKT STACK ALDER"
+                        }
+                    ]
                 }
             ],
             generalInfo: "Location: Sauthemptona PTFS\nICAO/IATA: ISAU / SAU\nLat/Long: N41° 41.0', W000° 11.5'\nElevation: 1 ft\n\nAirport Use: Public",
@@ -1282,18 +1714,14 @@ function generateAirports(): Airport[] {
                     type: "concrete"
                 }
 			],
-            commsInfo: "ATIS: 113.350\nSauthemptona Ground: 130.880\nSauthemptona Tower: 118.200\nSauthemptona Radar: 122.730\nBrighton Control: 127.825",
+            commsInfo: "Sauthemptona Tower: 118.200\nBrighton Control: 127.825",
         },
         {
             code: "ISKP",
             friendlyName: "Skopelos Airfield",
             groundCallsign: "",
             towerCallsigns: [
-                "Skopelos Approach",
                 "Skopelos Centre",
-                "Skopelos Control",
-                "Skopelos Director",
-                "Skopelos Radar",
                 "Skopelos Tower",
             ],
             hasGround: false,
@@ -1315,18 +1743,15 @@ function generateAirports(): Airport[] {
                     type: "grass"
                 }
 			],
-            commsInfo: "Skopelos Tower: 123.250",
+            commsInfo: "Skopelos Tower: 123.250\nSotaf Centre: 128.600",
         },
         {
             code: "ITKO",
             friendlyName: "Tokyo",
             groundCallsign: "Tokyo Ground",
             towerCallsigns: [
-                "Tokyo Approach",
                 "Tokyo Centre",
                 "Tokyo Control",
-                "Tokyo Director",
-                "Tokyo Radar",
                 "Tokyo Tower",
             ],
             hasGround: true,
@@ -1337,6 +1762,35 @@ function generateAirports(): Airport[] {
                 {
                     author: "Official",
                     link: "https://github.com/Treelon/ptfs-charts/tree/main/Orenji/Tokyo"
+                },
+                {
+                    author: "AeroNav",
+                    link: "https://aeronav.space/app#ITKO/19-01",
+                    sids: [
+                        {
+                            name: "ASTRO1",
+                            runways: ["02", "31"],
+                            transitions: ["BLANK", "ONDER", "PROBE", "DINER"]
+                        },
+                        {
+                            name: "HONDA1",
+                            runways: ["02", "20"]
+                        },
+                        {
+                            name: "LETSE1",
+                            runways: ["02"],
+                            transitions: ["RENDR", "PROBE", "DINER"]
+                        },
+                        {
+                            name: "ONDER1",
+                            runways: ["13", "20"],
+                            transitions: ["PROBE", "DINER"]
+                        },
+                        {
+                            name: "TOKYO1",
+                            runways: ["02", "13", "20", "31"]
+                        }
+                    ]
                 },
                 {
                     author: "Nikita39Gamer, userwastaken",
@@ -1585,12 +2039,95 @@ function generateAirports(): Airport[] {
                     ]
                 },
                 {
-                    author: "GA4RIE1",
-                    link: "https://docs.google.com/document/d/1NjssUTQnlHVQiZciry656h5ZBu2xW7lJu2Q2L5G90CU/edit"
-                },
-                {
-                    author: "SQD_YEET",
-                    link: "https://docs.google.com/presentation/d/1PPpJoNXSOLL5DUMBSexPGDbDskA2nMkrPglJ35szKF4/edit#slide=id.gc6f90357f_0_0"
+                    author: "24scope",
+                    link: "https://24scope.zedruc.net",
+                    sids: [
+                        {
+                            name: "NIKON1A",
+                            runways: ["02"],
+                            route: "NIKON"
+                        },
+                        {
+                            name: "NIKON1D",
+                            runways: ["31"],
+                            route: "NIKON"
+                        },
+                        {
+                            name: "CHILY1A",
+                            runways: ["02"],
+                            route: "LETSE CHILY"
+                        },
+                        {
+                            name: "CHILY1B",
+                            runways: ["13"],
+                            route: "LETSE CHILY"
+                        },
+                        {
+                            name: "HONDA1A",
+                            runways: ["02"],
+                            route: "LETSE HONDA"
+                        },
+                        {
+                            name: "HONDA1B",
+                            runways: ["13"],
+                            route: "LETSE HONDA"
+                        },
+                        {
+                            name: "KNIFE1B",
+                            runways: ["13"],
+                            route: "KNIFE"
+                        },
+                        {
+                            name: "KNIFE1C",
+                            runways: ["20"],
+                            route: "KNIFE"
+                        },
+                        {
+                            name: "JOOPY1B",
+                            runways: ["13"],
+                            route: "ONDER JOOPY"
+                        },
+                        {
+                            name: "JOOPY1C",
+                            runways: ["20"],
+                            route: "ONDER JOOPY"
+                        },
+                        {
+                            name: "GULEG1C",
+                            runways: ["20"],
+                            route: "PIPER GULEG"
+                        },
+                        {
+                            name: "GULEG1D",
+                            runways: ["31"],
+                            route: "ASTRO GULEG"
+                        },
+                        {
+                            name: "BULLY1A",
+                            runways: ["02"],
+                            route: "SHIBA BULLY"
+                        },
+                        {
+                            name: "BULLY1C",
+                            runways: ["20"],
+                            route: "ASTRO BULLY"
+                        },
+                        {
+                            name: "BULLY1D",
+                            runways: ["31"],
+                            route: "ASTRO BULLY"
+                        },
+                        {
+                            name: "SHIBA1A",
+                            runways: ["02"],
+                            route: "SHIBA"
+                        },
+                        {
+                            name: "SHIBA1D",
+                            runways: ["31"],
+                            route: "SHIBA"
+                        }
+                    ]
                 }
             ],
             generalInfo: "Location: Orenji PTFS\nICAO/IATA: ITKO / HND\nLat/Long: N41° 59.2', W000° 00.2'\nElevation: 1 ft\n\nAirport Use: Public",
@@ -1608,7 +2145,7 @@ function generateAirports(): Airport[] {
                     type: "concrete"
                 }
 			],
-            commsInfo: "ATIS: 128.800\nTokyo Delivery: 121.825\nTokyo Ground: 118.225\nTokyo Tower: 118.800\nTokyo Departure: 119.100\nTokyo Control: 132.300",
+            commsInfo: "Tokyo Ground: 118.225\nTokyo Tower: 118.800\nTokyo Control: 132.300",
             topDowns: [
                 "IDCS",
                 "IBRD"
@@ -1636,7 +2173,7 @@ function generateAirports(): Airport[] {
                 {
                     name1: "08",
                     name2: "26",
-                    length: 1130,
+                    length: 1137,
                     type: "concrete"
                 }
             ],
@@ -1647,11 +2184,8 @@ function generateAirports(): Airport[] {
             friendlyName: "Keflavik",
             groundCallsign: "Keflavik Ground",
             towerCallsigns: [
-                "Keflavik Approach",
                 "Keflavik Centre",
                 "Keflavik Control",
-                "Keflavik Director",
-                "Keflavik Radar",
                 "Keflavik Tower",
             ],
             hasGround: true,
@@ -1663,19 +2197,138 @@ function generateAirports(): Airport[] {
                     author: "Official",
                     link: "https://github.com/Treelon/ptfs-charts/tree/main/Grindavik/Keflavik"
                 },
+                {
+                    author: "AeroNav",
+                    link: "https://aeronav.space/app#IKFL/19-01",
+                    sids: [
+                        {
+                            name: "BLANK1",
+                            runways: ["07", "16", "25", "34"]
+                        },
+                        {
+                            name: "CELAR5",
+                            runways: ["07", "16", "25", "34"],
+                            transitions: ["SUNST", "SAWPE", "SPACE"]
+                        },
+                        {
+                            name: "GVK2",
+                            runways: ["07", "16", "25", "34"]
+                        },
+                        {
+                            name: "WILLG1",
+                            runways: ["07", "16", "25", "34"]
+                        }
+                    ]
+                },,
+                {
+                    author: "24scope",
+                    link: "https://24scope.zedruc.net",
+                    sids: [
+                        {
+                            name: "THENR1A",
+                            runways: ["07"],
+                            route: "HAWKN THENR"
+                        },
+                        {
+                            name: "THENR1D",
+                            runways: ["34"],
+                            route: "HAWKN THENR"
+                        },
+                        {
+                            name: "YOUTH1A",
+                            runways: ["07"],
+                            route: "HAWKN YOUTH"
+                        },
+                        {
+                            name: "YOUTH1D",
+                            runways: ["34"],
+                            route: "HAWKN YOUTH"
+                        },
+                        {
+                            name: "SUNST1A",
+                            runways: ["07"],
+                            route: "SUNST"
+                        },
+                        {
+                            name: "SUNST1B",
+                            runways: ["16"],
+                            route: "CELAR SUNST"
+                        },
+                        {
+                            name: "SPACE1A",
+                            runways: ["07"],
+                            route: "CELAR SPACE"
+                        },
+                        {
+                            name: "SPACE1B",
+                            runways: ["16"],
+                            route: "CELAR SPACE"
+                        },
+                        {
+                            name: "SHREK1B",
+                            runways: ["16"],
+                            route: "SHREK"
+                        },
+                        {
+                            name: "SHREK1C",
+                            runways: ["25"],
+                            route: "SHREK"
+                        },
+                        {
+                            name: "THACC1B",
+                            runways: ["16"],
+                            route: "THACC"
+                        },
+                        {
+                            name: "THACC1C",
+                            runways: ["25"],
+                            route: "THACC"
+                        },
+                        {
+                            name: "THACC1D",
+                            runways: ["34"],
+                            route: "GOLDN THACC"
+                        },
+                        {
+                            name: "FRANK1B",
+                            runways: ["16"],
+                            route: "FRANK"
+                        },
+                        {
+                            name: "FRANK1C",
+                            runways: ["25"],
+                            route: "FRANK"
+                        },
+                        {
+                            name: "FRANK1D",
+                            runways: ["34"],
+                            route: "GOLDN FRANK"
+                        },
+                        {
+                            name: "ACRES1C",
+                            runways: ["25"],
+                            route: "GOLDN ACRES"
+                        },
+                        {
+                            name: "ACRES1D",
+                            runways: ["34"],
+                            route: "ACRES"
+                        }
+                    ]
+                }
             ],
             generalInfo: "Location: Grindavik PTFS\nICAO/IATA: IKFL / KEF\n\nAirport Use: Public",
             runwayInfo: [
                 {
                     name1: "07",
                     name2: "25",
-                    length: 3430,
+                    length: 3471,
                     type: "concrete"
                 },
                 {
                     name1: "16",
                     name2: "34",
-                    length: 3430,
+                    length: 3471,
                     type: "concrete"
                 }
             ],
@@ -1699,14 +2352,40 @@ function generateAirports(): Airport[] {
                 {
                     author: "Official",
                     link: "https://github.com/Treelon/ptfs-charts/tree/main/Grindavik/Pingeyri"
-                },
+                },,
+                {
+                    author: "24scope",
+                    link: "https://24scope.zedruc.net",
+                    sids: [
+                        {
+                            name: "BLANK1A",
+                            runways: ["13"],
+                            route: "YOUTH BLANK"
+                        },
+                        {
+                            name: "SUNST1A",
+                            runways: ["13"],
+                            route: "HAWKN SUNST"
+                        },
+                        {
+                            name: "CELAR1A",
+                            runways: ["13"],
+                            route: "GVK CELAR"
+                        },
+                        {
+                            name: "FRANK1A",
+                            runways: ["13"],
+                            route: "GOLDN FRANK"
+                        }
+                    ]
+                }
             ],
             generalInfo: "Location: Grindavik PTFS\nICAO/IATA: ITEY / TEY\n\nAirport Use: Public",
             runwayInfo: [
                 {
                     name1: "13",
                     name2: "31",
-                    length: 1000,
+                    length: 1387,
                     type: "concrete"
                 }
             ],
@@ -1717,9 +2396,6 @@ function generateAirports(): Airport[] {
             friendlyName: "Training Centre",
             groundCallsign: "",
             towerCallsigns: [
-                "Training Centre Approach",
-                "Training Centre Director",
-                "Training Centre Radar",
                 "Training Centre Tower",
             ],
             hasGround: false,
@@ -1732,8 +2408,55 @@ function generateAirports(): Airport[] {
                     link: "https://github.com/Treelon/ptfs-charts/tree/main/Rockford/Training%20Center"
                 },
                 {
-                    author: "DarthD3NN15",
-                    link: "https://docs.google.com/presentation/d/1gNU9XNr-D6ioJBg1Ndia6nUuzP01G6cSnFoRoWM8DF8/edit#slide=id.p"
+                    author: "24scope",
+                    link: "https://24scope.zedruc.net",
+                    sids: [
+                        {
+                            name: "LAVNO1B",
+                            runways: ["36"],
+                            route: "LAVNO"
+                        },
+                        {
+                            name: "JAMSI1B",
+                            runways: ["36"],
+                            route: "GODLU JAMSI"
+                        },
+                        {
+                            name: "LAZER1A",
+                            runways: ["18"],
+                            route: "LAZER"
+                        },
+                        {
+                            name: "LAZER1B",
+                            runways: ["36"],
+                            route: "GODLU LAZER"
+                        },
+                        {
+                            name: "FORIA1A",
+                            runways: ["18"],
+                            route: "FORIA"
+                        },
+                        {
+                            name: "REAPR1A",
+                            runways: ["18"],
+                            route: "ODOKU REAPR"
+                        },
+                        {
+                            name: "ACIDS1A",
+                            runways: ["18"],
+                            route: "ODOKU ACIDS"
+                        },
+                        {
+                            name: "EXMOR1B",
+                            runways: ["36"],
+                            route: "PEPUL EXMOR"
+                        },
+                        {
+                            name: "MOGTA1B",
+                            runways: ["36"],
+                            route: "MOGTA"
+                        }
+                    ]
                 }
             ],
             generalInfo: "Location: Rockford PTFS\nICAO/IATA: ITRC / TRN\nLat/Long: N41° 41.2', E000° 00.3'\nElevation: 80 ft\n\nAirport Use: Public",
@@ -1746,99 +2469,6 @@ function generateAirports(): Airport[] {
                 }
 			],
             commsInfo: "Training Centre Tower: 119.150\nRockford Centre: 124.850",
-        },
-        {
-            code: "TVO",
-            friendlyName: "Tavaro Seabase",
-            groundCallsign: "",
-            towerCallsigns: [
-                "Tavaro Approach",
-                "Tavaro Director",
-                "Tavaro Radar",
-                "Tavaro Tower",
-            ],
-            hasGround: false,
-            defaultTowerFrequency: "121.800",
-            defaultGroundFrequency: "",
-            maxAcft: "Amphibian",
-            chartPacks: [
-                {
-                    author: "Official",
-                    link: "https://github.com/Treelon/ptfs-charts/tree/main/Grindavik/Tavaro%20Seabase"
-                },
-            ],
-            generalInfo: "Location: Grindavik PTFS\nIATA: TVO\nLat/Long: N41° 50.2', W000° 10.6'\nElevation: 0 ft\n\nAirport Use: Public",
-            runwayInfo: [
-                {
-                    name1: "4W",
-                    name2: "21W",
-                    length: 1000,
-                    type: "water"
-                }
-            ],
-            commsInfo: "Tavaro Tower: 121.800\nKeflavik Control: 126.750"
-        },
-        {
-            code: "SHV",
-            friendlyName: "Sea Haven Seabase",
-            groundCallsign: "",
-            towerCallsigns: [
-                "Sea Haven Approach",
-                "Sea Haven Director",
-                "Sea Haven Radar",
-                "Sea Haven Tower",
-            ],
-            hasGround: false,
-            defaultTowerFrequency: "118.625",
-            defaultGroundFrequency: "",
-            maxAcft: "Amphibian",
-            chartPacks: [
-                {
-                    author: "Official",
-                    link: "https://github.com/Treelon/ptfs-charts/tree/main/Perth/Sea%20Haven"
-                },
-            ],
-            generalInfo: "Location: Perth PTFS\nIATA: SHV\nLat/Long: N41° 55.7', E000° 09.2'\nElevation: 0 ft\n\nAirport Use: Public",
-            runwayInfo: [
-                {
-                    name1: "18W",
-                    name2: "36W",
-                    length: 1000,
-                    type: "water"
-                }
-            ],
-            commsInfo: "Sea Haven Tower: 118.625\nPerth Centre: 136.250"
-        },
-        {
-            code: "OWO",
-            friendlyName: "Waterloo Seabase",
-            groundCallsign: "",
-            towerCallsigns: [
-                "Waterloo Approach",
-                "Waterloo Director",
-                "Waterloo Radar",
-                "Waterloo Tower",
-            ],
-            hasGround: false,
-            defaultTowerFrequency: "118.600",
-            defaultGroundFrequency: "",
-            maxAcft: "Amphibian",
-            chartPacks: [
-                {
-                    author: "Official",
-                    link: "https://github.com/Treelon/ptfs-charts/tree/main/Rockford/Waterloo"
-                },
-            ],
-            generalInfo: "Location: Rockford PTFS\nIATA: OWO\nLat/Long: N41° 40.4', W000° 01.1'\nElevation: 0 ft\n\nAirport Use: Public",
-            runwayInfo: [
-                {
-                    name1: "10W",
-                    name2: "28W",
-                    length: 1000,
-                    type: "water"
-                }
-            ],
-            commsInfo: "Waterloo Radar: 118.600\nRockford Centre: 124.850"
         }
     ]
 }

@@ -550,6 +550,816 @@ function generateWaypoints(): Waypoint[] {
             y: 1687,
             name: "SPACE",
         },
+        {
+            x: 1401,
+            y: 1915,
+            name: "ALISO",
+        },
+        {
+            x: 1426,
+            y: 2010,
+            name: "ALOHA",
+        },
+        {
+            x: 2921,
+            y: 2682,
+            name: "ALTRS",
+        },
+        {
+            x: 2444,
+            y: 1000,
+            name: "ANTNY",
+        },
+        {
+            x: 2634,
+            y: 2118,
+            name: "ARCHI",
+        },
+        {
+            x: 2136,
+            y: 1613,
+            name: "ARCUS",
+        },
+        {
+            x: 2000,
+            y: 1808,
+            name: "BACHE",
+        },
+        {
+            x: 840,
+            y: 2165,
+            name: "BARNI",
+        },
+        {
+            x: 2328,
+            y: 2421,
+            name: "BEGLE",
+        },
+        {
+            x: 1497,
+            y: 1661,
+            name: "BIGDY",
+        },
+        {
+            x: 1930,
+            y: 338,
+            name: "BLOND",
+        },
+        {
+            x: 2302,
+            y: 864,
+            name: "BONZA",
+        },
+        {
+            x: 2177,
+            y: 1732,
+            name: "BRBIE",
+        },
+        {
+            x: 1438,
+            y: 1711,
+            name: "BRDGE",
+        },
+        {
+            x: 1993,
+            y: 1790,
+            name: "BRISK",
+        },
+        {
+            x: 1931,
+            y: 302,
+            name: "BROWN",
+        },
+        {
+            x: 1893,
+            y: 2106,
+            name: "CAHIL",
+        },
+        {
+            x: 2182,
+            y: 2413,
+            name: "CANDL",
+        },
+        {
+            x: 1815,
+            y: 524,
+            name: "CECIL",
+        },
+        {
+            x: 1440,
+            y: 1836,
+            name: "CEMAC",
+        },
+        {
+            x: 2479,
+            y: 1739,
+            name: "CLEAR",
+        },
+        {
+            x: 1786,
+            y: 2029,
+            name: "CNRSE",
+        },
+        {
+            x: 641,
+            y: 1057,
+            name: "COOLR",
+        },
+        {
+            x: 2198,
+            y: 1712,
+            name: "CORAL",
+        },
+        {
+            x: 2038,
+            y: 1792,
+            name: "COTAF",
+        },
+        {
+            x: 1732,
+            y: 460,
+            name: "CREST",
+        },
+        {
+            x: 1818,
+            y: 526,
+            name: "CURVY",
+        },
+        {
+            x: 1537,
+            y: 2024,
+            name: "DAALE",
+        },
+        {
+            x: 2394,
+            y: 2088,
+            name: "DAGAT",
+        },
+        {
+            x: 1808,
+            y: 257,
+            name: "DAIYA",
+        },
+        {
+            x: 1290,
+            y: 1964,
+            name: "DARRK",
+        },
+        {
+            x: 3215,
+            y: 1817,
+            name: "DETOX",
+        },
+        {
+            x: 2356,
+            y: 2284,
+            name: "DIDDY",
+        },
+        {
+            x: 1667,
+            y: 1938,
+            name: "DIGGY",
+        },
+        {
+            x: 1039,
+            y: 1924,
+            name: "DINTY",
+        },
+        {
+            x: 3266,
+            y: 1449,
+            name: "DIZZI",
+        },
+        {
+            x: 1702,
+            y: 2026,
+            name: "DLREY",
+        },
+        {
+            x: 1718,
+            y: 2056,
+            name: "DOCKR",
+        },
+        {
+            x: 2051,
+            y: 1775,
+            name: "DUNES",
+        },
+        {
+            x: 1609,
+            y: 1963,
+            name: "EAGLE",
+        },
+        {
+            x: 1593,
+            y: 1535,
+            name: "EASTN",
+        },
+        {
+            x: 635,
+            y: 1830,
+            name: "ECHHO",
+        },
+        {
+            x: 2969,
+            y: 2263,
+            name: "ESERI",
+        },
+        {
+            x: 1606,
+            y: 1943,
+            name: "FABRA",
+        },
+        {
+            x: 1672,
+            y: 1584,
+            name: "FISHH",
+        },
+        {
+            x: 2065,
+            y: 1780,
+            name: "FISSK",
+        },
+        {
+            x: 2198,
+            y: 1712,
+            name: "FLOAT",
+        },
+        {
+            x: 2490,
+            y: 2682,
+            name: "FORCE",
+        },
+        {
+            x: 2020,
+            y: 2423,
+            name: "FRMIC",
+        },
+        {
+            x: 1739,
+            y: 1919,
+            name: "FUMBL",
+        },
+        {
+            x: 264,
+            y: 2106,
+            name: "GATTO",
+        },
+        {
+            x: 1937,
+            y: 1823,
+            name: "GIDDY",
+        },
+        {
+            x: 1890,
+            y: 452,
+            name: "GINGR",
+        },
+        {
+            x: 563,
+            y: 1256,
+            name: "GOLDN",
+        },
+        {
+            x: 1993,
+            y: 2454,
+            name: "GONDO",
+        },
+        {
+            x: 2509,
+            y: 1380,
+            name: "GOOSE",
+        },
+        {
+            x: 2234,
+            y: 1970,
+            name: "GORDO",
+        },
+        {
+            x: 2129,
+            y: 1454,
+            name: "GREEK",
+        },
+        {
+            x: 2198,
+            y: 1712,
+            name: "GULLS",
+        },
+        {
+            x: 1642,
+            y: 1939,
+            name: "GUPPI",
+        },
+        {
+            x: 2128,
+            y: 637,
+            name: "HAIGH",
+        },
+        {
+            x: 2213,
+            y: 671,
+            name: "HAVEN",
+        },
+        {
+            x: 796,
+            y: 1154,
+            name: "HAWKN",
+        },
+        {
+            x: 1694,
+            y: 2208,
+            name: "HAYNK",
+        },
+        {
+            x: 1611,
+            y: 1984,
+            name: "HIIPR",
+        },
+        {
+            x: 1694,
+            y: 2270,
+            name: "HOLTZ",
+        },
+        {
+            x: 2743,
+            y: 2421,
+            name: "HUNTR",
+        },
+        {
+            x: 915,
+            y: 1277,
+            name: "ICYYY",
+        },
+        {
+            x: 1802,
+            y: 1523,
+            name: "IZZAT",
+        },
+        {
+            x: 2383,
+            y: 922,
+            name: "JAKER",
+        },
+        {
+            x: 498,
+            y: 2091,
+            name: "JETTI",
+        },
+        {
+            x: 1449,
+            y: 2289,
+            name: "JUNOR",
+        },
+        {
+            x: 1853,
+            y: 551,
+            name: "KAIHO",
+        },
+        {
+            x: 2560,
+            y: 2610,
+            name: "KAYEE",
+        },
+        {
+            x: 2163,
+            y: 1718,
+            name: "KIIPR",
+        },
+        {
+            x: 2738,
+            y: 2090,
+            name: "KINDL",
+        },
+        {
+            x: 2252,
+            y: 510,
+            name: "KOORI",
+        },
+        {
+            x: 1637,
+            y: 1985,
+            name: "KRANG",
+        },
+        {
+            x: 479,
+            y: 2006,
+            name: "KROTE",
+        },
+        {
+            x: 1478,
+            y: 1947,
+            name: "KRSPI",
+        },
+        {
+            x: 1270,
+            y: 1695,
+            name: "LAAMP",
+        },
+        {
+            x: 1924,
+            y: 352,
+            name: "LATTE",
+        },
+        {
+            x: 1558,
+            y: 326,
+            name: "LAUDA",
+        },
+        {
+            x: 1534,
+            y: 304,
+            name: "LORRY",
+        },
+        {
+            x: 1930,
+            y: 2326,
+            name: "LUBAN",
+        },
+        {
+            x: 1767,
+            y: 280,
+            name: "LUBBY",
+        },
+        {
+            x: 1460,
+            y: 295,
+            name: "LYCEE",
+        },
+        {
+            x: 1585,
+            y: 345,
+            name: "LYCOS",
+        },
+        {
+            x: 2735,
+            y: 2682,
+            name: "MASEV",
+        },
+        {
+            x: 1984,
+            y: 1439,
+            name: "MATRX",
+        },
+        {
+            x: 1700,
+            y: 1154,
+            name: "MDWAY",
+        },
+        {
+            x: 1944,
+            y: 1949,
+            name: "MDWST",
+        },
+        {
+            x: 1997,
+            y: 1692,
+            name: "MJSTY",
+        },
+        {
+            x: 1761,
+            y: 297,
+            name: "MOCHA",
+        },
+        {
+            x: 2449,
+            y: 1783,
+            name: "MOSSY",
+        },
+        {
+            x: 2924,
+            y: 2004,
+            name: "MUTAN",
+        },
+        {
+            x: 2117,
+            y: 1822,
+            name: "NIFTY",
+        },
+        {
+            x: 2045,
+            y: 1904,
+            name: "NIXON",
+        },
+        {
+            x: 1905,
+            y: 1141,
+            name: "NKITA",
+        },
+        {
+            x: 1744,
+            y: 345,
+            name: "OPARL",
+        },
+        {
+            x: 1840,
+            y: 2269,
+            name: "OSHNN",
+        },
+        {
+            x: 1584,
+            y: 1964,
+            name: "OTTES",
+        },
+        {
+            x: 2061,
+            y: 1771,
+            name: "PAYNZ",
+        },
+        {
+            x: 1566,
+            y: 2270,
+            name: "PEEVE",
+        },
+        {
+            x: 2282,
+            y: 790,
+            name: "PH004",
+        },
+        {
+            x: 2485,
+            y: 781,
+            name: "PH005",
+        },
+        {
+            x: 2542,
+            y: 773,
+            name: "PH006",
+        },
+        {
+            x: 2587,
+            y: 766,
+            name: "PH007",
+        },
+        {
+            x: 2664,
+            y: 753,
+            name: "PH008",
+        },
+        {
+            x: 2653,
+            y: 719,
+            name: "PH009",
+        },
+        {
+            x: 2708,
+            y: 883,
+            name: "PH535",
+        },
+        {
+            x: 2495,
+            y: 783,
+            name: "PH545",
+        },
+        {
+            x: 2556,
+            y: 784,
+            name: "PH550",
+        },
+        {
+            x: 2590,
+            y: 772,
+            name: "PH555",
+        },
+        {
+            x: 2498,
+            y: 791,
+            name: "PH560",
+        },
+        {
+            x: 2246,
+            y: 1983,
+            name: "PMPKN",
+        },
+        {
+            x: 1987,
+            y: 1621,
+            name: "POPPY",
+        },
+        {
+            x: 2710,
+            y: 2450,
+            name: "PURKE",
+        },
+        {
+            x: 2447,
+            y: 842,
+            name: "QUAKE",
+        },
+        {
+            x: 1486,
+            y: 2094,
+            name: "QURAN",
+        },
+        {
+            x: 1709,
+            y: 1911,
+            name: "REEBO",
+        },
+        {
+            x: 1899,
+            y: 1209,
+            name: "RESUC",
+        },
+        {
+            x: 2492,
+            y: 930,
+            name: "RG001",
+        },
+        {
+            x: 1040,
+            y: 1787,
+            name: "RIZIN",
+        },
+        {
+            x: 2057,
+            y: 1763,
+            name: "ROCKY",
+        },
+        {
+            x: 2152,
+            y: 1023,
+            name: "ROMAN",
+        },
+        {
+            x: 1567,
+            y: 1963,
+            name: "SAGES",
+        },
+        {
+            x: 2027,
+            y: 2326,
+            name: "SAMPA",
+        },
+        {
+            x: 688,
+            y: 2073,
+            name: "SAYOW",
+        },
+        {
+            x: 1991,
+            y: 1878,
+            name: "SEBBY",
+        },
+        {
+            x: 1518,
+            y: 2137,
+            name: "SHAEF",
+        },
+        {
+            x: 580,
+            y: 1299,
+            name: "SKIII",
+        },
+        {
+            x: 1497,
+            y: 1326,
+            name: "SKYDV",
+        },
+        {
+            x: 2464,
+            y: 875,
+            name: "STEEP",
+        },
+        {
+            x: 2428,
+            y: 804,
+            name: "STOPR",
+        },
+        {
+            x: 1917,
+            y: 1204,
+            name: "SURGE",
+        },
+        {
+            x: 1817,
+            y: 1676,
+            name: "SWEET",
+        },
+        {
+            x: 2290,
+            y: 2095,
+            name: "SWIFT",
+        },
+        {
+            x: 1574,
+            y: 1989,
+            name: "TIMSE",
+        },
+        {
+            x: 2031,
+            y: 1774,
+            name: "TORUS",
+        },
+        {
+            x: 1191,
+            y: 1804,
+            name: "TOURR",
+        },
+        {
+            x: 2892,
+            y: 1342,
+            name: "TRESN",
+        },
+        {
+            x: 1725,
+            y: 1913,
+            name: "TURKA",
+        },
+        {
+            x: 668,
+            y: 1387,
+            name: "TVARO",
+        },
+        {
+            x: 1728,
+            y: 595,
+            name: "URAGA",
+        },
+        {
+            x: 1194,
+            y: 1802,
+            name: "URMOM",
+        },
+        {
+            x: 1637,
+            y: 1873,
+            name: "VALLY",
+        },
+        {
+            x: 2885,
+            y: 2034,
+            name: "VELRI",
+        },
+        {
+            x: 2295,
+            y: 2206,
+            name: "VIILL",
+        },
+        {
+            x: 2223,
+            y: 1199,
+            name: "VOICE",
+        },
+        {
+            x: 839,
+            y: 2071,
+            name: "VYDDA",
+        },
+        {
+            x: 1731,
+            y: 2129,
+            name: "WEILR",
+        },
+        {
+            x: 2037,
+            y: 2170,
+            name: "WILEK",
+        },
+        {
+            x: 1234,
+            y: 1201,
+            name: "WILLG",
+        },
+        {
+            x: 1914,
+            y: 1845,
+            name: "WIPOK",
+        },
+        {
+            x: 2132,
+            y: 1556,
+            name: "WNNDY",
+        },
+        {
+            x: 1757,
+            y: 1937,
+            name: "ZABKI",
+        },
+        {
+            x: 2019,
+            y: 1673,
+            name: "ZEPHR",
+        },
+        {
+            x: 1950,
+            y: 1809,
+            name: "ZIMLO",
+        },
+        {
+            x: 1924,
+            y: 2009,
+            name: "ZOOMM",
+        },
+        {
+            x: 2378,
+            y: 967,
+            name: "ZUPPA",
+        },
+        {
+            x: 613,
+            y: 2229,
+            name: "ZZOOO",
+        },
     ]
 }
 function generateVORDMEs(): VORDME[] {

@@ -1,6 +1,6 @@
 {
   "name": "ptfst-db",
-  "version": "1.3.0",
+  "version": "2.0.0",
   "description": "Database of ATC24 Data used for all PTFS Tools Applications",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
@@ -10,7 +10,11 @@
   },
   "type": "module",
   "author": "FormicAcid",
-  "license": "ISC",
+  "contributors": [{
+    "name": "awdev",
+    "email": "contact@awdevsoftware.org"
+  }]
+  "license": "CC-BY-NC-4.0",
   "dependencies": {
     "typescript": "^5.3.3"
   },
