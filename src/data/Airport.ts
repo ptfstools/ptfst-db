@@ -58,6 +58,16 @@ function generateAirports(): Airport[] {
                     sids: []
                  },
                 {
+                    author: "adonnell2008",
+                    link: "https://drive.google.com/file/d/1pY41x3g13W8uX2815EmHEVt4DJeO2QkK/view",
+                    sids: [
+                        { name: "MID 04 NORTH", runways: ["04"] },
+                        { name: "MID 04 SOUTH", runways: ["04"] },
+                        { name: "MID 22 NORTH", runways: ["22"] },
+                        { name: "MID 22 SOUTH", runways: ["22"] }
+                    ]
+                },
+                {
                     author: "24scope",
                     link: "https://24scope.zedruc.net",
                     sids: [
@@ -541,6 +551,16 @@ function generateAirports(): Airport[] {
                     link: "https://github.com/Treelon/ptfs-charts/tree/main/Cyprus/Henstridge"
                 },
                 {
+                    author: "StasON_Topp",
+                    link: "https://docs.google.com/document/d/1N_BRPg5vrUXyuh0StsqVJ9woOAe_w6iMgaVzsuSfKQQ/edit",
+                    sids: [
+                        { name: "AQWRT1A", runways: ["17"], route: "AQWRT" },
+                        { name: "FORIA1A", runways: ["17"], route: "FORIA" },
+                        { name: "AQWRT1B", runways: ["35"], route: "AQWRT" },
+                        { name: "FORIA1B", runways: ["35"], route: "FORIA" }
+                    ]
+                },
+                {
                     author: "24scope",
                     link: "https://24scope.zedruc.net",
                     sids: [
@@ -896,6 +916,19 @@ function generateAirports(): Airport[] {
                 {
                     author: "Official",
                     link: "https://github.com/Treelon/ptfs-charts/tree/main/Perth/Lukla"
+                },
+                {
+                    author: "EkayDuhh, Kita",
+                    link: "https://docs.google.com/document/d/1AKiBFBU1rz4D-HOWmMZ9VzaxCa1UednCUy-rwLwkFuQ/edit",
+                    sids: [
+                        { name: "WELLS1A", runways: ["09"], route: "ORG WELLS" },
+                        { name: "NOONU1A", runways: ["09"], route: "ORG NOONU" },
+                        { name: "KELLA1A", runways: ["09"], route: "ORG KELLA" },
+                        { name: "SISTA1A", runways: ["09"], route: "ORG SISTA" },
+                        { name: "TALIS1A", runways: ["09"], route: "ORG TALIS" },
+                        { name: "STRAX1A", runways: ["09"], route: "ORG STRAX" },
+                        { name: "TINDR1A", runways: ["09"], route: "ORG TINDR" }
+                    ]
                 }
             ],
             generalInfo: "Location: Perth PTFS\nICAO/IATA: ILKL / LUA\nLat/Long: N41° 54.4', E000° 09.2'\nElevation: 954 ft\n\nAirport Use: Public",
@@ -1790,6 +1823,39 @@ function generateAirports(): Airport[] {
                 {
                     author: "Official",
                     link: "https://github.com/Treelon/ptfs-charts/tree/main/Skopelos/Skopelos%20Airfield"
+                },
+                {
+                    author: "Alisoe",
+                    link: "https://drive.google.com/file/d/1Z9cGKwezwV_LL1tz0Uf257__fOexgvd7/view",
+                    sids: [
+                        { name: "OCEEN1V", runways: ["05"], route: "OCEEN" },
+                        { name: "CAWZE1V", runways: ["05"], route: "CAWZE" },
+                        { name: "DEL1V", runways: ["05"], route: "DEL" },
+                        { name: "CLR1V", runways: ["05"], route: "CLR" },
+                        { name: "ANYMS1V", runways: ["05"], route: "ANYMS" },
+                        { name: "OCEEN1L", runways: ["23"], route: "OCEEN" },
+                        { name: "CAWZE1L", runways: ["23"], route: "CAWZE" },
+                        { name: "DEL1L", runways: ["23"], route: "DEL" },
+                        { name: "CLR1L", runways: ["23"], route: "CLR" },
+                        { name: "ANYMS1L", runways: ["23"], route: "ANYMS" }
+                    ]
+                },
+                {
+                    author: "AvCharts (JTV13)",
+                    link: "https://drive.google.com/file/d/1xtKNluEwvTmuFLCs1_1lE5lYmdNBH66D/view",
+                    sids: [
+                        { name: "SKP1", runways: ["05", "23"] }
+                    ]
+                },
+                {
+                    author: "tiaguinho_2009",
+                    link: "https://drive.google.com/file/d/1BEaoKLa9hvXCPPKdkc4IGa9Wc22OXr0s/view",
+                    sids: [
+                        { name: "ANYMS2C", runways: ["05"], route: "ANYMS" },
+                        { name: "CAWZE5V", runways: ["05"], route: "CAWZE" },
+                        { name: "ANYMS2B", runways: ["23"], route: "ANYMS" },
+                        { name: "CAWZE5E", runways: ["23"], route: "CAWZE" }
+                    ]
                 }
             ],
             generalInfo: "Location: Skopelos PTFS\nICAO/IATA: ISKP / SKO\nLat/Long: N41° 45.5', E000° 10.2'\nElevation: 0 ft\n\nAirport Use: Public",
