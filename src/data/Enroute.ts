@@ -561,8 +561,8 @@ function generateWaypoints(): Waypoint[] {
             name: "ALOHA",
         },
         {
-            x: 2921,
-            y: 2682,
+            x: 2895,
+            y: 2686,
             name: "ALTRS",
         },
         {
@@ -1420,13 +1420,13 @@ function generateVORDMEs(): VORDME[] {
             name: "LCK",
         },
         {
-            x: 2755,
-            y: 2279,
+            x: 2750,
+            y: 2306,
             name: "PFO",
         },
         {
-            x: 1358,
-            y: 1730,
+            x: 1373,
+            y: 1719,
             name: "MLR",
         },
         {
@@ -1474,8 +1474,8 @@ function generateVORTACs(): VORTAC[] {
             name: "ORG",
         },
         {
-            x: 2904,
-            y: 1195,
+            x: 2917,
+            y: 1205,
             name: "HOT",
         },
         {
@@ -1504,8 +1504,8 @@ function generateVORTACs(): VORTAC[] {
             name: "CAN",
         },
         {
-            x: 2255,
-            y: 2551,
+            x: 2258,
+            y: 2565,
             name: "DIR",
         },
         {
@@ -1539,8 +1539,8 @@ function generateVORTACs(): VORTAC[] {
             name: "VOX",
         },
         {
-            x: 1449,
-            y: 1969,
+            x: 1458,
+            y: 1976,
             name: "GRY",
         },
         {
