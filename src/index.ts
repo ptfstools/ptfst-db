@@ -1,6 +1,6 @@
-import { generateAircraft, type Aircraft } from "./data/Aircraft";
-import { generateAirports, type Airport, type ChartPack } from "./data/Airport";
-import { generateFixes, type Fix } from "./data/Enroute";
+import { generateAircraft, type Aircraft } from "./data/Aircraft.js";
+import { generateAirports, type Airport, type ChartPack } from "./data/Airport.js";
+import { generateFixes, type Fix } from "./data/Enroute.js";
 
 const normalize = (value: string): string => value.trim().toUpperCase();
 
@@ -42,6 +42,6 @@ class PTFSTDB {
 }
 
 export { PTFSTDB };
-export * from "./data/Aircraft";
-export * from "./data/Airport";
-export * from "./data/Enroute";
+export * from "./data/Aircraft.js";
+export * from "./data/Airport.js";
+export * from "./data/Enroute.js";
