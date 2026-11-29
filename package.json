@@ -15,10 +15,11 @@
     "email": "contact@awdevsoftware.org"
   }],
   "license": "CC-BY-NC-4.0",
-  "dependencies": {
-    "typescript": "^5.3.3"
-  },
   "devDependencies": {
-    "@types/node": "^26.6.4"
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
   }
 }
