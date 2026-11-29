@@ -40,3 +40,13 @@ If you need assistance with ptfst-db or have any questions, feel free to join ou
 [Join our Discord Server](https://discord.gg/8tSu4ewdsM)
 
 
+
+## License
+
+[CC BY-NC 4.0](LICENSE). Use it in any project, open or closed source, as long as you give credit and do not make money from it. No selling it, no paid apps, no paywalled features built on it.
+
+Credit somewhere users can see it (an about page, credits screen or footer), for example:
+
+> Data from [ptfst-db](https://github.com/ptfstools/ptfst-db), licensed under CC BY-NC 4.0.
+
+For commercial use, ask first. Versions 1.3.0 and earlier were published under ISC.
