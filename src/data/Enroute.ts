@@ -1360,6 +1360,36 @@ function generateWaypoints(): Waypoint[] {
             y: 2229,
             name: "ZZOOO",
         },
+        {
+            x: 1618,
+            y: 2417,
+            name: "ACIDS",
+        },
+        {
+            x: 2588,
+            y: 774,
+            name: "BRAIN",
+        },
+        {
+            x: 2338,
+            y: 562,
+            name: "CROIS",
+        },
+        {
+            x: 1365,
+            y: 2645,
+            name: "DEATH",
+        },
+        {
+            x: 2694,
+            y: 1641,
+            name: "DELET",
+        },
+        {
+            x: 959,
+            y: 2653,
+            name: "ROBUX",
+        },
     ]
 }
 function generateVORDMEs(): VORDME[] {
@@ -1532,6 +1562,11 @@ function generateVORTACs(): VORTAC[] {
             x: 562,
             y: 1257,
             name: "GOL",
+        },
+        {
+            x: 2552,
+            y: 2427,
+            name: "MCD",
         },
     ]
 }
