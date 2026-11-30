@@ -1,3 +1,4 @@
+import type { GamePosition } from "./GamePosition.js";
 
 interface Airport {
     code: string,
@@ -13,6 +14,7 @@ interface Airport {
     runwayInfo: Runway[],
     commsInfo: string,
     topDowns?: string[],
+    gamePosition?: GamePosition,
 }
 interface Runway {
     name1: string,

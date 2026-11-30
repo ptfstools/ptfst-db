@@ -1,7 +1,10 @@
+import type { GamePosition } from "./GamePosition.js";
+
 interface Fix {
     x: number,
     y: number,
-    name: string
+    name: string,
+    game?: GamePosition
 }
 interface Waypoint extends Fix {
 
